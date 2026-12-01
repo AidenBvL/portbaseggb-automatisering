@@ -45,7 +45,24 @@
   var codeMatch = function (a, b) { return normCode(a) === b; };
 
   /** Geeft true als een regel van toepassing is op de context. */
+  /* Ids van vervallen regels (rules.default.js VERVALLEN), ook voor opgeslagen regelsets. */
+  var VERVALLEN_IDS = (function () {
+    var r = (typeof module !== 'undefined' && module.exports && typeof require === 'function') ? (function () { try { return require('./rules.default.js'); } catch (e) { return null; } })() : root.GGB_RULES;
+    return ((r && r.VERVALLEN) || []).map(function (x) { return x.id; });
+  })();
+
+  /** Geldt de regel (nog)? Niet als hij vervallen is of zijn einddatum (geldigTot, jjjj-mm-dd) voorbij is. */
+  function regelGeldig(rule, ctx) {
+    if (rule.vervallen || VERVALLEN_IDS.indexOf(rule.id) >= 0) return false;
+    if (rule.geldigTot) {
+      var peil = (ctx && ctx.peildatum) || new Date().toISOString().slice(0, 10);
+      if (String(peil) > String(rule.geldigTot)) return false;
+    }
+    return true;
+  }
+
   function matchRule(rule, ctx) {
+    if (!regelGeldig(rule, ctx)) return false;
     var type = normCode(ctx.type);
     var gn = normGn(ctx.gn);
     var animo = normCode(ctx.animo).split(' ')[0];

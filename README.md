@@ -477,6 +477,14 @@ Documentcodes: `HC` gezondheidscertificaat, `LAB` gecertificeerd labrapport,
 plaats van `documenten` ook `meldingen` bevatten (`{niveau, tekst}`), bijv.
 voor een invoerverbod.
 
+Een maatregel die is ingetrokken, haal je weg uit `DEFAULT_RULES` en zet je
+in `VERVALLEN` (met de reden): dan telt hij ook niet meer in een eerder in de
+browser opgeslagen regelset. Een tijdelijke maatregel krijgt
+`geldigTot: 'jjjj-mm-dd'`; daarna telt hij vanzelf niet meer mee. Zo is het
+analyseverslag voor schaaldieren uit Bangladesh (Beschikking 2008/630/EG,
+ingetrokken per 03-12-2015 door Uitv. Besluit (EU) 2015/2260) vervallen: voor
+garnalen uit Bangladesh is alleen het gezondheidscertificaat nodig.
+
 **De regelbank is een startset.** EU- en NVWA-eisen wijzigen regelmatig;
 controleer de regels tegen de actuele wetgeving en pas ze aan.
 

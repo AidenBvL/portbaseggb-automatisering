@@ -176,6 +176,23 @@ test('validateRules vindt fouten', () => {
   assert.ok(errs.length >= 3);
 });
 
+test('garnalen uit Bangladesh: alleen het gezondheidscertificaat; labrapport (2008/630/EG) vervallen sinds 2015', () => {
+  const ALLES = DEFAULT_RULES.concat(require('../data/rules.taric.json'));
+  const r = engine.requirementsFor({ type: 'PRD', gn: '03061792', animo: '206107', land: 'BD' }, ALLES);
+  assert.ok(r.vereisten.some((v) => v.type === 'HC' && v.niveau === 'verplicht'));
+  assert.ok(!r.vereisten.some((v) => v.type === 'LAB'), 'geen labrapport: ' + JSON.stringify(r.vereisten.map((v) => v.type + ':' + v.niveau)));
+  // Ook een oude, in de browser opgeslagen regelset met de vervallen regel telt niet meer
+  const oud = { id: 'bangladesh-schaaldieren-labrapport', type: 'PRD', gn: ['0306'], animo: '*', landen: ['BD'], documenten: [{ type: 'LAB', niveau: 'verplicht' }] };
+  assert.ok(!engine.requirementsFor({ type: 'PRD', gn: '03061792', land: 'BD' }, [oud]).vereisten.length);
+  assert.ok(require('../js/rules.default.js').VERVALLEN.some((x) => /2015\/2260/.test(x.reden)));
+});
+
+test('regel met einddatum (geldigTot) telt daarna niet meer mee', () => {
+  const regel = { id: 'tijdelijk', type: 'PRD', gn: ['0306'], animo: '*', landen: ['XX'], geldigTot: '2020-12-31', documenten: [{ type: 'LAB', niveau: 'verplicht' }] };
+  assert.strictEqual(engine.requirementsFor({ type: 'PRD', gn: '03061792', land: 'XX' }, [regel]).vereisten.length, 0);
+  assert.strictEqual(engine.requirementsFor({ type: 'PRD', gn: '03061792', land: 'XX', peildatum: '2020-06-01' }, [regel]).vereisten.length, 1);
+});
+
 console.log('\n' + passed + ' tests geslaagd');
 
 // ---------------------------------------------------------------------------

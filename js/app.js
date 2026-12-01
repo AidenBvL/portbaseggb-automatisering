@@ -47,7 +47,9 @@
   function save(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* opslag niet beschikbaar */ } }
 
   // ---------- state ----------
-  var manualRules = load(LS_RULES, null) || RULES.DEFAULT_RULES;
+  // Vervallen regels (bijv. Bangladesh-labrapport, 2008/630/EG) ook uit een opgeslagen regelset halen.
+  var VERVALLEN_IDS = (RULES.VERVALLEN || []).map(function (x) { return x.id; });
+  var manualRules = (load(LS_RULES, null) || RULES.DEFAULT_RULES).filter(function (r) { return VERVALLEN_IDS.indexOf(r.id) < 0; });
   var taricEnabled = load(LS_TARIC, true) !== false && TARIC_RULES.length > 0;
   var rules = [];
   function rebuildRules() { rules = manualRules.concat(taricEnabled ? TARIC_RULES : []); }

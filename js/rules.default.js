@@ -107,23 +107,6 @@
       bron: 'NVWA verscherpte controle aquacultuurproducten India (Besluit 2010/381/EU en opvolgende EU-maatregelen) – controleer actuele status'
     },
     {
-      id: 'bangladesh-schaaldieren-labrapport',
-      naam: 'Schaaldieren uit Bangladesh: analyseverslag residuen',
-      type: 'PRD',
-      gn: ['0306', '1605'],
-      animo: '*',
-      landen: ['BD'],
-      documenten: [
-        {
-          type: 'LAB',
-          niveau: 'verplicht',
-          verwijstNaar: 'HC',
-          opmerking: 'Analyseverslag residuen farmacologisch werkzame stoffen; moet verwijzen naar het gezondheidscertificaat.'
-        }
-      ],
-      bron: 'Beschikking 2008/630/EG (noodmaatregelen schaaldieren Bangladesh) – controleer actuele status'
-    },
-    {
       id: 'kaviaar-cites',
       naam: 'Kaviaar (steuren): CITES-invoervergunning',
       type: 'PRD',
@@ -236,7 +219,16 @@
     }
   ];
 
-  var exported = { DOC_TYPES: DOC_TYPES, LANDEN: LANDEN, DEFAULT_RULES: DEFAULT_RULES, VERSIE: '2026-09-22' };
+  /*
+   * Vervallen regels: worden genegeerd, ook als ze nog in een eerder opgeslagen
+   * (aangepaste) regelset in de browser staan. Een regel kan ook zelf een
+   * einddatum hebben: geldigTot: 'jjjj-mm-dd' (daarna telt hij niet meer mee).
+   */
+  var VERVALLEN = [
+    { id: 'bangladesh-schaaldieren-labrapport', reden: 'Beschikking 2008/630/EG (analyseverslag residuen bij schaaldieren uit Bangladesh) is per 03-12-2015 ingetrokken door Uitv. Besluit (EU) 2015/2260; sindsdien is alleen het gezondheidscertificaat nodig.' }
+  ];
+
+  var exported = { DOC_TYPES: DOC_TYPES, LANDEN: LANDEN, DEFAULT_RULES: DEFAULT_RULES, VERVALLEN: VERVALLEN, VERSIE: '2026-12-01' };
   if (typeof module !== 'undefined' && module.exports) {
     module.exports = exported;
   } else {

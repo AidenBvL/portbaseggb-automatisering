@@ -60,6 +60,11 @@
     return { sleutel: exp + ' > ' + ont, exporteur: s(r.exporteur.naam), ontvanger: ontvangerVan(r) };
   }
 
+  /** Scheepsnaam zonder reisnummer: "CMA CGM KINABALU-V-BX30L0N19" -> "cma cgm kinabalu". */
+  function scheepsnaam(v) {
+    return norm(v).split(' ').filter(function (w) { return !/\d/.test(w) && ['v', 'voy', 'voyage'].indexOf(w) < 0; }).join(' ');
+  }
+
   /* ---------------- leerbare velden ---------------- */
 
   var ALGEMEEN = [
@@ -81,9 +86,12 @@
   function velden(r) {
     var v = [];
     ALGEMEEN.forEach(function (a) { if (r[a[0]]) v.push(Object.assign({ sleutel: a[0], label: a[1] }, veldW(a[0]))); });
-    var schip = norm(r.vervoermiddelNaam && r.vervoermiddelNaam.waarde);
+    var schip = scheepsnaam(r.vervoermiddelNaam && r.vervoermiddelNaam.waarde);
     if (schip && r.vervoermiddelNationaliteit) {
-      v.push(Object.assign(veldW('vervoermiddelNationaliteit'), { sleutel: 'vlag|' + schip, label: 'Vlaggenstaat ' + s(r.vervoermiddelNaam.waarde), globaal: true }));
+      // Per schip (zonder reisnummer), over alle routes. Een vlag die de AI met zekerheid "hoog" van het HC
+      // (vak I.15) las, wordt nooit door het geheugen overschreven.
+      v.push(Object.assign(veldW('vervoermiddelNationaliteit'), { sleutel: 'vlag|' + schip, label: 'Vlaggenstaat ' + s(r.vervoermiddelNaam.waarde), globaal: true,
+        beschermd: function (x) { var f = x.vervoermiddelNationaliteit || {}; return !!f.waarde && f.zekerheid === 'hoog' && /\bHC\b/.test(s(f.bron)); } }));
     }
     ORGS.forEach(function (o) {
       if (!r[o[0]]) return;
@@ -222,6 +230,7 @@
       if (!t.gecorrigeerd || !t.totaal) return null;
       var beste = Object.keys(t.waarden).map(function (k) { return t.waarden[k]; }).sort(function (a, b) { return b.n - a.n; })[0];
       var nu = v.get(r);
+      if (v.beschermd && v.beschermd(r)) return null;
       if (!beste || !beste.waarde || beste.n < MIN_BEVESTIGD || beste.n / t.totaal < MIN_AANDEEL || norm(nu) === norm(beste.waarde)) return null;
       return { sleutel: v.sleutel, label: v.label, pad: v.pad, van: nu, naar: beste.waarde, n: beste.n, totaal: t.totaal, globaal: !!v.globaal, veld: v };
     }).filter(Boolean);

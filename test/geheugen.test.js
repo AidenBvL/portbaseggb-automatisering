@@ -158,6 +158,25 @@ test('vergeten en samenvoegen (geheugen van een collega)', () => {
   assert.deepStrictEqual(G.laad({ versie: 99 }), G.leeg(), 'onbekende versie: leeg');
 });
 
+test('vlaggenstaat: per schip zonder reisnummer; een vlag van het HC (zekerheid hoog) wordt nooit overschreven', () => {
+  const g = G.leeg();
+  const schip = (naam, vlag, z = 'laag', bron = '') => voorstel({ vervoermiddelNaam: v(naam), vervoermiddelNationaliteit: { waarde: vlag, bron, zekerheid: z } });
+  // Twee eerdere zendingen: AI gaf niets, de declarant vulde FR in
+  for (const reis of ['A1', 'B2']) {
+    const o = schip('CMA CGM KINABALU-V-' + reis + '0N19', '');
+    const d = G.kopie(o); d.vervoermiddelNationaliteit.waarde = 'FR';
+    G.leer(g, { id: reis, origineel: o, definitief: d });
+  }
+  // Nieuwe reis, vlag onbekend: geheugen vult FR in (ander reisnummer telt als hetzelfde schip)
+  const leeg = schip('CMA CGM KINABALU-V-BX30L0N19', '');
+  assert.ok(G.suggesties(g, leeg).some((x) => x.sleutel === 'vlag|cma cgm kinabalu' && x.naar === 'FR'));
+  // HC vak I.15 zegt Malta met zekerheid hoog: niet overschrijven
+  const hc = schip('CMA CGM KINABALU-V-BX30L0N19', 'MT', 'hoog', 'HC vak I.15 Identification p.7 (| Malta)');
+  assert.ok(!G.suggesties(g, hc).some((x) => /^vlag\|/.test(x.sleutel)));
+  G.pasToe(g, hc);
+  assert.strictEqual(hc.vervoermiddelNationaliteit.waarde, 'MT');
+});
+
 /* ---------------- organisaties (Portbase-keuzes) ---------------- */
 
 const PLAK = ['Name', 'Address', 'Postal code', 'City', 'Approval number', 'ID type', 'ID number', 'Activity', 'Section', 'Chapter', '',
