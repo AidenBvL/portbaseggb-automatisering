@@ -484,6 +484,10 @@ browser opgeslagen regelset. Een tijdelijke maatregel krijgt
 analyseverslag voor schaaldieren uit Bangladesh (Beschikking 2008/630/EG,
 ingetrokken per 03-12-2015 door Uitv. Besluit (EU) 2015/2260) vervallen: voor
 garnalen uit Bangladesh is alleen het gezondheidscertificaat nodig.
+Het analyseverslag voor **aquacultuurproducten uit India** geldt wel nog:
+eerst Besluit 2010/381/EU, sinds 15-12-2022 Uitv. Ver. (EU) 2021/405 bijlage
+-I (testresultaten op chlooramfenicol, tetracyclines en nitrofuraan-
+metabolieten). Die regel geldt niet voor wild gevangen vis (Animo 102108).
 
 **De regelbank is een startset.** EU- en NVWA-eisen wijzigen regelmatig;
 controleer de regels tegen de actuele wetgeving en pas ze aan.

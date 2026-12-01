@@ -187,6 +187,15 @@ test('garnalen uit Bangladesh: alleen het gezondheidscertificaat; labrapport (20
   assert.ok(require('../js/rules.default.js').VERVALLEN.some((x) => /2015\/2260/.test(x.reden)));
 });
 
+test('garnalen uit India: labrapport alleen bij aquacultuur (2021/405 bijlage -I), niet bij wild gevangen', () => {
+  const lab = (animo) => engine.requirementsFor({ type: 'PRD', gn: '03061792', animo, land: 'IN' }, DEFAULT_RULES).vereisten.filter((v) => v.type === 'LAB')[0];
+  assert.strictEqual(lab('206107').niveau, 'verplicht', 'aquacultuur');
+  assert.ok(lab(''), 'Animo onbekend: voor de zekerheid wel');
+  assert.strictEqual(lab('102108'), undefined, 'wild gevangen: geen labrapport');
+  const regel = DEFAULT_RULES.filter((r) => r.id === 'india-aquacultuur-labrapport')[0];
+  assert.ok(/2021\/405 bijlage -I/.test(regel.bron) && /chlooramfenicol/.test(regel.documenten[0].opmerking));
+});
+
 test('regel met einddatum (geldigTot) telt daarna niet meer mee', () => {
   const regel = { id: 'tijdelijk', type: 'PRD', gn: ['0306'], animo: '*', landen: ['XX'], geldigTot: '2020-12-31', documenten: [{ type: 'LAB', niveau: 'verplicht' }] };
   assert.strictEqual(engine.requirementsFor({ type: 'PRD', gn: '03061792', land: 'XX' }, [regel]).vereisten.length, 0);

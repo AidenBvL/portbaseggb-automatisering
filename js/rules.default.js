@@ -95,16 +95,17 @@
       type: 'PRD',
       gn: VIS_GN,
       animo: '*',
+      animoExclude: ['102108'], // wild gevangen ("andere visserijproducten dan 206107") valt er niet onder
       landen: ['IN'],
       documenten: [
         {
           type: 'LAB',
           niveau: 'verplicht',
           verwijstNaar: 'HC',
-          opmerking: 'Analyseverslag van een erkend laboratorium op residuen van farmacologisch werkzame stoffen (o.a. chlooramfenicol, nitrofuraan-metabolieten, tetracyclines). Het rapport moet verwijzen naar het bijbehorende gezondheidscertificaat.'
+          opmerking: 'Alleen bij aquacultuurproducten (niet wild gevangen): de zending moet vergezeld gaan van de resultaten van een analytische test op een officieel monster in India, met name op chlooramfenicol, tetracycline, oxytetracycline, chloortetracycline en nitrofuraan-metabolieten (methoden volgens Beschikking 2002/657/EG). Het rapport moet verwijzen naar het bijbehorende gezondheidscertificaat. Zonder dit verslag wordt elke zending bij aankomst bemonsterd en vastgehouden tot de uitslag (art. 2 lid 2 en art. 4); daarnaast wordt minstens 50% van de zendingen bemonsterd, per inrichting van herkomst (art. 3, gewijzigd bij 2016/1774/EU).'
         }
       ],
-      bron: 'NVWA verscherpte controle aquacultuurproducten India (Besluit 2010/381/EU en opvolgende EU-maatregelen) – controleer actuele status'
+      bron: 'Uitv. Ver. (EU) 2021/405 bijlage -I (bijzondere voorwaarden, sinds 15-12-2022); voorheen Besluit 2010/381/EU art. 2 (gewijzigd bij 2012/690/EU en 2016/1774/EU) – controleer de actuele geconsolideerde versie'
     },
     {
       id: 'kaviaar-cites',
