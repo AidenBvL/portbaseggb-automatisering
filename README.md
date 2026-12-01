@@ -59,6 +59,47 @@ Drie tabbladen:
 
 ## AI invullen: GGB maken vanuit het HC en andere documenten
 
+### Keuringsplicht: geen GGB voor producten die niet keuringsplichtig zijn
+
+Een GGB (CHED) is alleen nodig voor keuringsplichtige goederen: producten van
+dierlijke oorsprong en samengestelde producten (GGB-P, Uitv. Ver. (EU)
+2021/632), levensmiddelen van niet-dierlijke oorsprong die met dat land in
+bijlage I/II van Uitv. Ver. (EU) 2019/1793 staan (GGB-D), en levende dieren.
+Andere levensmiddelen, bijvoorbeeld **panko** (tarwebloem, gist, glucose,
+zout) uit China, zijn niet keuringsplichtig, ook als er een algemeen
+gezondheidscertificaat bij zit: alleen een gewone douaneaangifte.
+
+Bovenaan elk voorstel staat daarom de kaart **Keuringsplicht**
+(`js/keuringsplicht.js`), per goederenitem:
+
+1. **TARIC** voor GN-code + land van oorsprong: geen maatregel met N853
+   (GGB-P), C678 (GGB-D) of C640 (GGB-A) → niet keuringsplichtig.
+2. Maatregel zonder inhoudelijke vrijstelling → keuringsplichtig (de AI kan
+   dat niet opheffen).
+3. Maatregel mét inhoudelijke vrijstelling → de **samenstelling** uit de
+   documenten beslist. Bijv. GN 1905 90 30 heeft "veterinaire controle (N853)"
+   maar ook **Y930** (*valt niet onder 2021/632*): zonder dierlijke
+   bestanddelen niet keuringsplichtig, samengesteld (met ei, boter, …) wel
+   (Y931: houdbare samengestelde producten mogelijk vrijgesteld). Bij
+   2019/1793 met Y937 (de bijlage is smaller dan de GN-code) telt het oordeel
+   van de AI; anders *controleren*.
+
+De AI levert daarvoor per goederenitem de **ingrediënten**, **dierlijke
+oorsprong** (ja / nee / samengesteld / onbekend), houdbaarheid en een eigen
+oordeel met reden; die zijn in het voorstel aan te passen.
+
+| Uitkomst | Gevolg |
+|---|---|
+| **Geen GGB nodig** | *Invullen in Portbase* uitgeschakeld, kritiek aandachtspunt. *Toch een GGB maken* kan, na bevestiging. |
+| **Controleren** | Invullen pas na het vinkje "Ik heb gecontroleerd dat deze zending keuringsplichtig is". |
+| **Keuringsplichtig** | Declaratietype (CHED-P/CHED-D) volgt uit TARIC. Goederenitems die zelf niet keuringsplichtig zijn staan op *Opnemen in GGB: uit* en worden niet ingevuld. |
+| **Onbekend** (geen GN-code/land/TARIC) | Geen blokkade. |
+
+Ook het tabblad **Documentcheck** waarschuwt als een declaratie in Portbase
+volgens TARIC geen enkel keuringsplichtig goederenitem heeft. De bijlagen van
+2019/1793 wijzigen vaak: houd de TARIC-kennisbank actueel (`python3
+sync/run.py`, maandelijks via de workflow).
+
 In het paneel op de Portbase-pagina, tabblad **AI invullen** (drie stappen:
 *Documenten → Controleren → Invullen*, bovenaan zichtbaar). Met de
 kolommenknop in de kop wissel je tussen **compact** (één kolom naast het
@@ -445,6 +486,7 @@ controleer de regels tegen de actuele wetgeving en pas ze aan.
 node test/engine.test.js
 node test/ai.test.js                     # normalisatie + documentcheck op AI-voorstel
 node test/geheugen.test.js               # Smart Memory (profielen, leren, toepassen, sjablonen)
+node test/keuringsplicht.test.js         # keuringsplicht: TARIC + samenstelling (bijv. panko uit China: geen GGB)
 node test/ai-extract.test.mjs            # Claude-aanroep met nagebootste API (na npm install in ai/)
 node test/ai-aanbieders.test.mjs         # ChatGPT, Gemini, modellenlijst (na npm install in ai/)
 PW_EXPERIMENTAL_SERVICE_WORKER_NETWORK_EVENTS=1 node test/e2e-extensie.mjs   # extensie in Chromium (Playwright)
@@ -465,6 +507,7 @@ extension/ai.bundle.js        gebundelde Anthropic SDK + extract (gebouwd uit ai
 ai/src/extract.mjs            uitlezen van documenten met Claude (structured output)
 ai/src/aanbieders.mjs         ChatGPT en Gemini, verdeler per aanbieder, modellen ophalen
 js/ggb-ai.js                  schema, prompt, normalisatie, koppeling met documentcheck
+js/keuringsplicht.js          keuringsplicht per goederenitem (TARIC N853/C678/C640 + vrijstellingen + samenstelling)
 js/geheugen.js                Smart Memory: routes herkennen, leren van correcties, sjablonen
 docs/redesign.md              ontwerp: layout-blueprint, design system, Smart Memory-specificatie
 index.html                    GUI

@@ -756,6 +756,11 @@
 
     gebruikt = [];
     for (var g = 0; g < (r.goederen || []).length && !run.gestopt; g++) {
+      if (r.goederen[g].opnemen === false) {
+        // Niet keuringsplichtig (keuringsplicht-check): hoort niet in de GGB.
+        push('Goods item(s)', { naam: 'HC ' + (r.goederen[g].hcRegels || '#' + (g + 1)) + ' – GN ' + r.goederen[g].gnCode, waarde: r.goederen[g].omschrijving || '', status: 'overgeslagen', melding: 'niet keuringsplichtig; niet in de GGB opgenomen' });
+        continue;
+      }
       meld('Goederenitem ' + (g + 1) + '…');
       var gk = await legeKaart('app-form-goods-items', /^goods item/i, ['button[data-test="add-goods-item"]'], /add goods item/i, gebruikt);
       if (!gk) {

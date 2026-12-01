@@ -24,7 +24,7 @@
   window.__ggbPanelLoaded = true;
 
   var ENGINE = window.GGB_ENGINE, RULES = window.GGB_RULES, PORTBASE = window.GGB_PORTBASE, RENDER = window.GGB_RENDER;
-  var AI = window.GGB_AI, FILL = window.GGB_FILL, G = window.GGB_GEHEUGEN;
+  var AI = window.GGB_AI, FILL = window.GGB_FILL, G = window.GGB_GEHEUGEN, KP = window.GGB_KEURINGSPLICHT;
   var data = null, R = null, rules = RULES.DEFAULT_RULES;
   var host, shadow, body, statusEl, lastFp = '', collapsed = false, timer = null, lastDecl = null, tab = 'check', layout = 'compact';
 
@@ -195,6 +195,11 @@
     'tr.doel td{background:var(--pb-z)}tr.doel input{box-shadow:0 0 0 3px rgba(31,79,209,.18)}',
     '.datum-hint{display:block;font-size:.68rem;color:var(--pb);margin-top:.1rem}.datum-hint:empty{display:none}',
     '#voorstel.f-controle tr[data-z="hoog"],#voorstel.f-controle .groep[data-z="hoog"],#voorstel.f-laag tr[data-z="hoog"],#voorstel.f-laag tr[data-z="middel"],#voorstel.f-laag .groep[data-z="hoog"],#voorstel.f-laag .groep[data-z="middel"]{display:none}',
+    '.kp{border:1px solid var(--lijn);border-left:5px solid #9aa7b6;border-radius:12px;padding:.6rem .75rem;margin-bottom:.7rem;background:#fff}',
+    '.kp-niet{border-left-color:#b42318;background:#fff6f5}.kp-keuringsplichtig{border-left-color:#16794c}.kp-controleren{border-left-color:#b26a00;background:#fffaf0}',
+    '.kp-kop{display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.9rem}.kp-tekst{font-size:.8rem;margin:.25rem 0 .4rem}',
+    '.kp-items{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35rem;font-size:.78rem}.kp-redenen{color:var(--zacht);margin:.15rem 0 0 .2rem}',
+    '.kp-keuringsplichtig .kp-redenen{display:none}.kp-actie{display:flex;gap:.5rem;align-items:center;justify-content:space-between;margin-top:.5rem;flex-wrap:wrap}',
     '.badge.samen{background:#fff1d6;color:#8a4b00;border:1px solid #f3cf8a;text-transform:none;letter-spacing:0}',
     '.geleerd{padding:.3rem .25rem .1rem;font-size:.76rem;line-height:1.5}.geleerd:empty{display:none}.geleerd .badge{margin-right:.2rem}',
     '.uit .groep{opacity:.55}.uit .groep .gt .dn{text-decoration:line-through}',
@@ -399,7 +404,7 @@
     res.items.forEach(function (it) { it.vereisten.forEach(function (v) { if (v.status !== 'ok') problemen++; }); });
     $('tel-check').textContent = problemen ? String(problemen) : (res.items.length ? '✓' : '');
     $('tel-check').className = 'tel ' + (problemen ? res.status : 'ok');
-    var html = R.renderDeclResult(res);
+    var html = kpDeclaratieHtml(decl) + R.renderDeclResult(res);
     if (data && data.taric) {
       decl.goederen.forEach(function (g) {
         var t = R.renderTaric({ gn: g.gn, land: decl.landOorsprong }, { zonderVoetnoot: true });
@@ -590,7 +595,12 @@
     ai.addEventListener('change', function (e) {
       var t = e.target;
       if (!t.getAttribute || !aiResultaat) return;
-      if (t.getAttribute('data-pad')) { renderAiCheck(); renderFeiten(); renderKop(); }
+      if (t.getAttribute('data-pad')) { renderAiCheck(); renderFeiten(); renderKop(); if (/gnCode|landOorsprong|ingredienten/.test(t.getAttribute('data-pad'))) renderKeuringsplicht(); }
+      var dl = t.getAttribute('data-dierlijk');
+      if (dl != null) { aiResultaat.goederen[+dl].dierlijkeOorsprong = t.value; renderKeuringsplicht(); }
+      var go = t.getAttribute('data-goed-opnemen');
+      if (go != null) { aiResultaat.goederen[+go].opnemen = t.checked; renderAiCheck(); updateFillKnop(); }
+      if (t.id === 'kp-bevestig') { aiResultaat.kpBevestigd = t.checked; updateFillKnop(); }
       var an = t.getAttribute('data-animo');
       if (an != null) { aiResultaat.goederen[+an].animoCode = t.value; renderAiCheck(); }
       var dt = t.getAttribute('data-doctype');
@@ -641,6 +651,11 @@
       var sj = t.getAttribute('data-sjabloon');
       if (sj != null) laadSjabloon(sj);
       if (t.id === 'mem-export') exporteerGeheugen();
+      var kpa = t.getAttribute('data-kp');
+      if (kpa === 'toch') {
+        if (confirm('Volgens de keuringsplicht-check is voor deze zending geen GGB nodig. Toch een GGB maken?')) { aiResultaat.kpOverride = true; renderKeuringsplicht(); bewaarVoorstel(); }
+      }
+      if (kpa === 'terug') { aiResultaat.kpOverride = false; renderKeuringsplicht(); bewaarVoorstel(); }
       if (t.id === 'mem-vergeet') vergeetHuidigProfiel();
       var ov = t.getAttribute('data-org-vergeet');
       if (ov != null) vergeetGeleerdeOrganisatie(ov);
@@ -746,6 +761,97 @@
     return pad.split('.').reduce(function (o, k) { return o == null ? undefined : o[k]; }, obj);
   }
 
+  /* ======================= Keuringsplicht ======================= */
+
+  /** Oordeel over het huidige voorstel (null zolang de TARIC-gegevens niet geladen zijn). */
+  function kpOordeel(r) {
+    r = r || aiResultaat;
+    if (!r || !R || !data || !data.taric || !KP) return null;
+    return KP.beoordeel(r, R.taricMeasuresFor);
+  }
+
+  /**
+   * Nieuw voorstel: keuringsplicht bepalen. Niet-keuringsplichtige goederenitems
+   * gaan niet in de GGB; het declaratietype volgt uit TARIC; is niets
+   * keuringsplichtig, dan staat dat als eerste (kritiek) aandachtspunt.
+   */
+  function pasKeuringsplichtToe(r) {
+    var kp = kpOordeel(r);
+    if (!kp) return;
+    if (kp.status === 'keuringsplichtig' || kp.status === 'controleren') {
+      kp.items.forEach(function (it, i) { if (it.status === 'niet' && kp.status === 'keuringsplichtig') r.goederen[i].opnemen = false; });
+      if (kp.type === 'PRD' || kp.type === 'LNV') {
+        var nu = r.declaratieType.waarde;
+        if (nu !== kp.type) {
+          if (nu) r.waarschuwingen.unshift('Declaratietype aangepast van ' + (nu === 'PRD' ? 'CHED-P' : 'CHED-D') + ' naar ' + (kp.type === 'PRD' ? 'CHED-P' : 'CHED-D') + ' volgens de keuringsplicht-check (TARIC).');
+          r.declaratieType = { waarde: kp.type, bron: 'Keuringsplicht-check (TARIC + samenstelling)', zekerheid: kp.status === 'keuringsplichtig' ? 'hoog' : 'middel' };
+        }
+      }
+    }
+    if (kp.status === 'niet') {
+      r.waarschuwingen.unshift('Niet keuringsplichtig: geen GGB nodig. ' + kp.items.map(function (it, i) { return 'Goederenitem ' + (i + 1) + ' (GN ' + (r.goederen[i].gnCode || '?') + '): ' + it.redenen[0]; }).join(' ') + ' Maak geen GGB aan; alleen een gewone douaneaangifte.');
+    }
+  }
+
+  var KP_LABEL = { keuringsplichtig: 'Keuringsplichtig', niet: 'Niet keuringsplichtig', controleren: 'Controleren', onbekend: 'Onbekend' };
+  var KP_BADGE = { keuringsplichtig: 'ok', niet: 'fout', controleren: 'aandacht', onbekend: 'info' };
+
+  /** Kaart bovenaan het voorstel: is een GGB nodig? */
+  function keuringsplichtHtml() {
+    var r = aiResultaat, kp = kpOordeel();
+    if (!kp) return '<section class="kp kp-onbekend" id="keuringsplicht" data-status="onbekend"><div class="kp-kop"><b>Keuringsplicht</b><span class="badge info">TARIC laden…</span></div></section>';
+    var titel = kp.status === 'niet' ? 'Geen GGB nodig' : kp.status === 'keuringsplichtig' ? (KP.TYPE_NAAM[kp.type] || 'GGB') + ' nodig' : kp.status === 'controleren' ? 'Is een GGB nodig? Controleer' : 'Keuringsplicht onbekend';
+    var html = '<section class="kp kp-' + kp.status + '" id="keuringsplicht" data-status="' + kp.status + '"><div class="kp-kop"><b>' + esc(titel) + '</b><span class="badge ' + KP_BADGE[kp.status] + '">' + esc(KP_LABEL[kp.status]) + '</span></div>' +
+      '<div class="kp-tekst">' + esc(kp.tekst) + '</div><ul class="kp-items">' + kp.items.map(function (it, i) {
+        var g = r.goederen[i];
+        return '<li><span class="badge ' + KP_BADGE[it.status] + '">' + esc(KP_LABEL[it.status]) + '</span> <b>Goederenitem ' + (i + 1) + '</b> <span class="muted">GN ' + esc(g.gnCode || '?') + (g.omschrijving ? ' · ' + esc(g.omschrijving) : '') + '</span>' +
+          '<div class="small kp-redenen">' + it.redenen.map(esc).join('<br>') + '</div></li>';
+      }).join('') + '</ul>';
+    if (kp.status === 'niet') {
+      html += r.kpOverride
+        ? '<div class="kp-actie"><span class="small">Je hebt gekozen om toch een GGB te maken.</span> <button class="link" data-kp="terug">Terug: geen GGB</button></div>'
+        : '<div class="kp-actie"><span class="small"><b>Invullen in Portbase is uitgeschakeld.</b> Maak geen GGB aan voor deze zending.</span> <button class="btn klein" data-kp="toch" title="Alleen als je zeker weet dat de NVWA een GGB wil (bijv. op verzoek)">Toch een GGB maken</button></div>';
+    } else if (kp.status === 'controleren') {
+      html += '<label class="kp-actie small"><input type="checkbox" id="kp-bevestig"' + (r.kpBevestigd ? ' checked' : '') + '> Ik heb gecontroleerd dat deze zending keuringsplichtig is (GGB nodig)</label>';
+    }
+    return html + '</section>';
+  }
+  function renderKeuringsplicht() {
+    var el = $('keuringsplicht');
+    if (el) el.outerHTML = keuringsplichtHtml();
+    kpItemBadges();
+    renderFeiten();
+    renderKop();
+    updateFillKnop();
+  }
+
+  /** Geen GGB nodig (en niet bewust toch gekozen)? */
+  function geenGgb() { var kp = kpOordeel(); return !!(kp && kp.status === 'niet' && aiResultaat && !aiResultaat.kpOverride); }
+
+  function kpItemBadges() {
+    var kp = kpOordeel();
+    alle('[data-kp-item]').forEach(function (b) { var it = kp && kp.items[+b.getAttribute('data-kp-item')]; b.className = 'badge ' + (it ? KP_BADGE[it.status] : 'info'); b.textContent = it ? KP_LABEL[it.status] : '–'; });
+  }
+
+  /** Is invullen geblokkeerd door de keuringsplicht? Geeft de reden of ''. */
+  function kpBlokkade() {
+    var r = aiResultaat, kp = kpOordeel();
+    if (!r || !kp) return '';
+    if (kp.status === 'niet' && !r.kpOverride) return 'Niet keuringsplichtig: geen GGB nodig. Invullen is uitgeschakeld (zie Keuringsplicht bovenaan).';
+    if (kp.status === 'controleren' && !r.kpBevestigd) return 'Keuringsplicht niet zeker: bevestig bovenaan dat de zending keuringsplichtig is voordat je invult.';
+    if (r.goederen.length && r.goederen.every(function (g) { return g.opnemen === false; })) return 'Geen enkel goederenitem staat op "Opnemen in GGB".';
+    return '';
+  }
+
+  /** Documentcheck-tab: waarschuwing als de declaratie in Portbase niet keuringsplichtig lijkt. */
+  function kpDeclaratieHtml(decl) {
+    if (!KP || !R || !data || !data.taric || !decl.goederen.length) return '';
+    var kp = KP.beoordeel({ landOorsprong: decl.landOorsprong, goederen: decl.goederen.map(function (g) { return { gnCode: g.gn }; }) }, R.taricMeasuresFor);
+    if (kp.status === 'niet') return '<div class="melding fout" id="kp-declaratie"><b>Geen GGB nodig?</b> Volgens TARIC is geen enkel goederenitem keuringsplichtig (GN ' + esc(decl.goederen.map(function (g) { return g.gn; }).join(', ')) + ' uit ' + esc(decl.landOorsprong || '?') + '). Controleer of deze GGB wel aangemaakt moet worden.</div>';
+    if (kp.status === 'controleren') return '<div class="melding aandacht" id="kp-declaratie"><b>Keuringsplicht controleren.</b> ' + esc(kp.items.filter(function (x) { return x.status === 'controleren'; }).map(function (x) { return x.redenen[0]; }).join(' ')) + '</div>';
+    return '';
+  }
+
   /* ======================= Smart Memory ======================= */
 
   function laadGeheugen() {
@@ -770,6 +876,7 @@
    * bewaren om van te leren, en Smart Memory toepassen (correcties + eerder akkoord).
    */
   function neemVoorstel(r) {
+    pasKeuringsplichtToe(r);
     bepaalDocumentenVoor(r);
     aiOrigineel = G.kopie(r);
     var advies = G.pasToe(geheugen, r);
@@ -1236,7 +1343,8 @@
     var netto = r.goederen.reduce(function (a, g) { return a + (+g.nettoGewicht || 0); }, 0);
     var hc = r.documenten.filter(function (d) { return d.type === 'HC'; })[0];
     var feiten = [
-      ['Type', r.declaratieType.waarde === 'LNV' ? 'CHED-D' : r.declaratieType.waarde === 'PRD' ? 'CHED-P' : '–'],
+      ['Keuringsplicht', (function () { var kp = kpOordeel(); return !kp ? '–' : kp.status === 'niet' ? 'Nee – geen GGB' : kp.status === 'keuringsplichtig' ? (kp.type === 'LNV' ? 'Ja – CHED-D' : kp.type === 'PRD' ? 'Ja – CHED-P' : 'Ja') : KP_LABEL[kp.status]; })()],
+      ['Type', geenGgb() ? '– (geen GGB)' : r.declaratieType.waarde === 'LNV' ? 'CHED-D' : r.declaratieType.waarde === 'PRD' ? 'CHED-P' : '–'],
       ['Oorsprong', landTekst(r.landOorsprong.waarde)],
       ['Grenspost', r.grenscontrolepost.waarde || '–'],
       ['B/L', r.bol.waarde || '–'],
@@ -1252,7 +1360,7 @@
   function renderKop() {
     var r = aiResultaat, chip = $('profiel-chip');
     if (!r) { $('sub').textContent = 'Documentcheck en AI invullen'; chip.hidden = true; return; }
-    var delen = [r.dossierNr ? 'Dossier ' + r.dossierNr : '', r.bol.waarde ? 'B/L ' + r.bol.waarde : '', r.declaratieType.waarde === 'PRD' ? 'CHED-P' : r.declaratieType.waarde === 'LNV' ? 'CHED-D' : ''].filter(Boolean);
+    var delen = [r.dossierNr ? 'Dossier ' + r.dossierNr : '', r.bol.waarde ? 'B/L ' + r.bol.waarde : '', geenGgb() ? 'geen GGB nodig' : r.declaratieType.waarde === 'PRD' ? 'CHED-P' : r.declaratieType.waarde === 'LNV' ? 'CHED-D' : ''].filter(Boolean);
     $('sub').textContent = delen.join(' · ') || 'Voorstel van ' + tijdTekst(aiTijd);
     var info = profielInfo();
     chip.hidden = !info;
@@ -1458,7 +1566,7 @@
     renderDossier();
     renderKop();
 
-    var html = '<section class="kaart profiel" id="profiel" hidden></section><div id="voorstel">';
+    var html = keuringsplichtHtml() + '<section class="kaart profiel" id="profiel" hidden></section><div id="voorstel">';
     html += blok('blok-alg', 'Algemeen, goederen en vervoer', '<table class="velden">' + ALG_LABELS.map(function (l) {
       var w = r[l[0]];
       return rij(esc(l[1]), invoer(l[0] + '.waarde', w.waarde, w.zekerheid, { datum: l[0] === 'aankomstDatum' }), w.zekerheid, zekerheidBadge(w.zekerheid, w.bron));
@@ -1511,12 +1619,17 @@
         rij('Code op HC (zoekterm GN)', invoer('goederen.' + i + '.gnCodeHc', g.gnCodeHc)) +
         rij('Soort (wetensch. naam, I.28)', invoer('goederen.' + i + '.wetenschappelijkeNaam', g.wetenschappelijkeNaam)) +
         rij('Aard product (HC I.28)', invoer('goederen.' + i + '.aardProduct', g.aardProduct)) +
+        rij('Ingrediënten', invoer('goederen.' + i + '.ingredienten', g.ingredienten, '', { ph: 'samenstelling volgens specificatie/etiket' })) +
+        rij('Dierlijke oorsprong', '<select data-dierlijk="' + i + '">' + [['ja', 'ja (vlees, vis, zuivel, ei, …)'], ['samengesteld', 'samengesteld (met dierlijk bestanddeel)'], ['nee', 'nee (niets dierlijks)'], ['onbekend', 'onbekend']].map(function (o) {
+          return '<option value="' + o[0] + '"' + (o[0] === (g.dierlijkeOorsprong || 'onbekend') ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join('') + '</select>') +
+        rij('Keuringsplicht', '<span class="badge info" data-kp-item="' + i + '">–</span> <label class="small"><input type="checkbox" data-goed-opnemen="' + i + '"' + (g.opnemen === false ? '' : ' checked') + '> Opnemen in GGB</label>') +
         rij('ANIMO code', '<select data-animo="' + i + '"><option value="">– kies –</option>' + AI.ANIMO_CODES.map(function (a) {
           return '<option value="' + esc(a.code) + '"' + (a.code === g.animoCode ? ' selected' : '') + '>' + esc(a.code + ' – ' + a.omschrijving) + '</option>'; }).join('') + '</select>'), slechtste([g.zekerheid, bz || 'hoog']));
     }).join('') || '<div class="melding aandacht">Geen goederenitems herkend.</div>', telPil(r.goederen.length));
 
     html += '</div><div id="ai-verslag"></div>';
     $('ai-result').innerHTML = html;
+    kpItemBadges();
     renderBrutoCheck();
     $('check-kaart').innerHTML = '<details class="kaart" id="blok-check" open><summary>Benodigde documenten <span class="rechts" id="check-status"></span></summary><div id="ai-check"></div></details>';
     zetZFilter(zFilter);
@@ -1586,9 +1699,10 @@
   function updateFillKnop() {
     var knop = $('ai-fill');
     if (!knop) return;
-    var ok = FILL.formulierAanwezig();
-    knop.disabled = !ok || vulBezig;
+    var ok = FILL.formulierAanwezig(), blok = kpBlokkade();
+    knop.disabled = !ok || vulBezig || !!blok;
     if (vulBezig) return;
+    if (blok) { $('ai-fill-hint').textContent = blok; return; }
     var open = openPunten();
     $('ai-fill-hint').textContent = ok ? (open ? open + ' aandachtspunt' + (open === 1 ? '' : 'en') + ' nog niet gecontroleerd. ' : '') + 'De declaratie wordt niet opgeslagen of verstuurd: alleen in de zoekvensters klikt de extensie op Save. Controleer het formulier en klik zelf op Save/Send.' : 'Open in Portbase "New declaration" (of een bewerkbare declaratie) om in te vullen.';
   }
@@ -1602,7 +1716,7 @@
   var ST_VOLGORDE = ['ingevuld', 'handmatig', 'niet gevonden', 'fout', 'overgeslagen'];
 
   async function aiInvullen() {
-    if (!aiResultaat || vulBezig) return;
+    if (!aiResultaat || vulBezig || kpBlokkade()) return;
     vulBezig = true;
     leerNu();
     var knop = $('ai-fill'), stopKnop = $('ai-stop');
@@ -1700,6 +1814,7 @@
       R = RENDER.create({ ENGINE: ENGINE, DOC_TYPES: RULES.DOC_TYPES, LANDEN: window.GGB_LANDNAMEN, NOMEN: res.nomenclatuur || {}, TARIC: res.taric });
       $('foot-info').textContent = res.taric ? 'TARIC ' + (res.taric.extractieDatum || '') + ' · ' + (res.taricRules || []).length + ' auto-regels' : 'Alleen handmatige regels (TARIC-data niet geladen)';
       refresh(true);
+      if (aiResultaat) renderKeuringsplicht(); // TARIC nu geladen: keuringsplicht van een al getoond voorstel bijwerken
       new MutationObserver(schedule).observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['value', 'class'] });
       document.addEventListener('input', schedule, true);
       document.addEventListener('change', schedule, true);

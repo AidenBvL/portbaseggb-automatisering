@@ -127,6 +127,7 @@
     '  jachttrofeeën 312000; sperma 301201; embryo\'s 302202; mest 303000; pathogenen 317000; hooi en stro 318000.'
   ];
 
+  var DIERLIJK_KEUZE = ['ja', 'nee', 'samengesteld', 'onbekend'];
   var DOC_CODES = ['HC', 'LAB', 'CATCH', 'OFFCERT', 'PRIVATT', 'CITES', 'COI', 'PHYTO', 'COMM', 'OTHER'];
   var ZEKERHEID = ['hoog', 'middel', 'laag'];
 
@@ -226,6 +227,11 @@
         wetenschappelijkeNaam: str('Soort, wetenschappelijke naam zoals op het HC (vak I.28 "Species"), bijv. "Penaeus vannamei" of "Gallus gallus". Leeg als niet vermeld.'),
         aardProduct: str('Aard/behandeling van het product zoals op het HC (vak I.28 "Nature of commodity", "Treatment type", "Type of product"), bijv. "Farmed, frozen", "Wild caught", "Meat preparation, frozen", "Shelf-stable composite product". Letterlijk overnemen.'),
         containernummer: str('Container waarin dit item zit, indien bekend'),
+        ingredienten: str('Samenstelling/ingrediënten zoals op productspecificatie, etiket, factuur of HC (bijv. "wheat flour, yeast, glucose, salt"). Leeg als nergens vermeld.'),
+        dierlijkeOorsprong: str('Is het product van dierlijke oorsprong? "ja" (vlees, vis, schaal-/weekdieren, zuivel, ei, honing, gelatine, darmen, ...), "nee" (geen enkel dierlijk bestanddeel), "samengesteld" (plantaardig met een dierlijk bestanddeel, bijv. koekjes met boter of ei, noedels met ei, pizza met kaas), "onbekend" als de samenstelling niet in de documenten staat.', DIERLIJK_KEUZE),
+        houdbaar: str('Houdbaar bij kamertemperatuur (ambient, "store at ambient/room temperature")? "ja", "nee" (gekoeld/bevroren) of "onbekend".', ['ja', 'nee', 'onbekend']),
+        keuringsplicht: str('Is dit goederenitem keuringsplichtig bij invoer (GGB/CHED nodig)? Zie de instructies: "ja", "nee" of "onbekend".', ['ja', 'nee', 'onbekend']),
+        keuringsplichtReden: str('Korte reden voor keuringsplicht, met de grondslag (bijv. "Geen dierlijke bestanddelen; GN 1905 uit CN niet in bijlage I/II van 2019/1793: niet keuringsplichtig").'),
         bron: str('Bron'),
         zekerheid: str('Zekerheid', ZEKERHEID)
       })
@@ -243,6 +249,19 @@
     'GGB (Gemeenschappelijk Gezondheidsdocument van Binnenkomst, CHED-P of CHED-D) in Portbase moet worden ingevuld.',
     '',
     'Regels:',
+    '- Bepaal EERST of de zending keuringsplichtig is, per goederenitem (velden ingredienten, dierlijkeOorsprong, houdbaar,',
+    '  keuringsplicht, keuringsplichtReden). Een GGB (CHED) in Portbase is alleen nodig voor:',
+    '    * GGB-P (CHED-P): producten van dierlijke oorsprong en samengestelde producten (plantaardig + dierlijk bestanddeel,',
+    '      Uitv. Ver. (EU) 2021/632; houdbare samengestelde producten kunnen vrijgesteld zijn volgens art. 3 van 2021/630);',
+    '    * GGB-D (CHED-D): levensmiddelen/diervoeders van niet-dierlijke oorsprong die met dat land van oorsprong in bijlage I',
+    '      of II van Uitv. Ver. (EU) 2019/1793 staan (actuele geconsolideerde versie), of onder een bijzondere maatregel vallen.',
+    '  Andere levensmiddelen zijn NIET keuringsplichtig, ook als er een algemeen gezondheidscertificaat van het land van',
+    '  herkomst bij zit (bijv. panko/paneermeel van tarwebloem, gist, glucose en zout uit China: geen dierlijke bestanddelen,',
+    '  niet in bijlage I/II van 2019/1793, dus geen GGB). Verklaringen/testrapporten over de verpakking (papier, PE) maken een',
+    '  product niet keuringsplichtig; voedselcontactmateriaal is alleen keuringsplichtig bij keukengerei van polyamide of',
+    '  melamine uit China/Hongkong (Ver. (EU) 284/2011). Lees de samenstelling uit specificatie, etiket, factuur of HC.',
+    '  Is geen enkel goederenitem keuringsplichtig: zet declaratieType op "" en meld als eerste waarschuwing "Niet',
+    '  keuringsplichtig: geen GGB nodig" met de reden. Vul de overige velden wel in (de declarant beslist).',
     '- Neem waarden letterlijk over uit de documenten. Verzin niets: als een gegeven niet in de documenten staat, laat het',
     '  veld leeg ("") en zet zekerheid op "laag". Afleidingen (bijv. CHED-type uit de GN-code, landcode uit een adres,',
     '  grenscontrolepost uit de haven van binnenkomst) zijn toegestaan, maar vermeld dat in "bron" en gebruik "middel".',
@@ -542,6 +561,11 @@
         animoCode: ANIMO_CODES.some(function (a) { return a.code === s(g.animoCode); }) ? s(g.animoCode) : '',
         wetenschappelijkeNaam: s(g.wetenschappelijkeNaam),
         aardProduct: s(g.aardProduct),
+        ingredienten: s(g.ingredienten),
+        dierlijkeOorsprong: DIERLIJK_KEUZE.indexOf(s(g.dierlijkeOorsprong)) >= 0 ? s(g.dierlijkeOorsprong) : 'onbekend',
+        houdbaar: ['ja', 'nee'].indexOf(s(g.houdbaar)) >= 0 ? s(g.houdbaar) : 'onbekend',
+        keuringsplicht: ['ja', 'nee'].indexOf(s(g.keuringsplicht)) >= 0 ? s(g.keuringsplicht) : 'onbekend',
+        keuringsplichtReden: s(g.keuringsplichtReden),
         containernummer: s(g.containernummer).toUpperCase().replace(/[^A-Z0-9]/g, ''),
         bron: s(g.bron),
         zekerheid: ZEKERHEID.indexOf(g.zekerheid) >= 0 ? g.zekerheid : 'laag'
@@ -671,6 +695,11 @@
         batchnummer: samen(l.map(function (x) { return x.batchnummer; })),
         aardProduct: samen(l.map(function (x) { return x.aardProduct; })),
         aanvullendeEenheden: samen(l.map(function (x) { return x.aanvullendeEenheden; })),
+        ingredienten: samen(l.map(function (x) { return x.ingredienten; })),
+        // Voorzichtig: het "meest dierlijke" en "meest keuringsplichtige" oordeel van de samengevoegde regels.
+        dierlijkeOorsprong: ['ja', 'samengesteld', 'onbekend', 'nee'].filter(function (v) { return l.some(function (x) { return x.dierlijkeOorsprong === v; }); })[0] || 'onbekend',
+        keuringsplicht: ['ja', 'onbekend', 'nee'].filter(function (v) { return l.some(function (x) { return x.keuringsplicht === v; }); })[0] || 'onbekend',
+        keuringsplichtReden: samen(l.map(function (x) { return x.keuringsplichtReden; })),
         bron: l.map(function (x) { return x.bron; }).filter(function (x, i, a) { return x && a.indexOf(x) === i; }).join('; '),
         zekerheid: l.reduce(function (z, x) { return ZEKERHEID.indexOf(x.zekerheid) > ZEKERHEID.indexOf(z) ? x.zekerheid : z; }, 'hoog')
       });
@@ -713,7 +742,7 @@
         return { naam: doc.type, type: doc.type, identificatie: doc.identificatie, datum: doc.datumAfgifte, verwijstNaar: doc.verwijstNaar, bestand: doc.bestand, landAfgifte: doc.landAfgifte,
           aliassen: [doc.imsocReferentie, doc.certificaatReferentie].filter(function (x) { return x && x !== doc.identificatie; }) };
       }),
-      goederen: r.goederen.map(function (g) {
+      goederen: r.goederen.filter(function (g) { return g.opnemen !== false; }).map(function (g) {
         return { gn: g.gnCode, animo: g.animoCode || '', omschrijving: g.omschrijving, brutoGewicht: g.brutoGewicht, nettoGewicht: g.nettoGewicht };
       })
     };
@@ -862,7 +891,7 @@
   }
 
   var exported = {
-    ANIMO_CODES: ANIMO_CODES, PORTBASE_DOCTYPE: PORTBASE_DOCTYPE, PORTBASE_DOCTYPES: PORTBASE_DOCTYPES, bepaalGgbDocumenten: bepaalGgbDocumenten,
+    ANIMO_CODES: ANIMO_CODES, DIERLIJK_KEUZE: DIERLIJK_KEUZE, PORTBASE_DOCTYPE: PORTBASE_DOCTYPE, PORTBASE_DOCTYPES: PORTBASE_DOCTYPES, bepaalGgbDocumenten: bepaalGgbDocumenten,
     PROVIDERS: PROVIDERS, EFFORTS: EFFORTS, instellingen: instellingen, aanbiederProbleem: aanbiederProbleem,
     handmatigePrompt: handmatigePrompt, leesJsonAntwoord: leesJsonAntwoord,
     SCHEMA: SCHEMA, SYSTEM: SYSTEM, DOC_CODES: DOC_CODES,

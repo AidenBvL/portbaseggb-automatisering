@@ -525,6 +525,58 @@ try {
   await o2.screenshot({ path: path.join(os.tmpdir(), 'ggb-opties-organisaties.png'), fullPage: true });
   assert.deepStrictEqual(fouten, []);
 
+  /* ================= Keuringsplicht: geen GGB voor niet-keuringsplichtige levensmiddelen ================= */
+  // Panko (paneermeel: tarwebloem, gist, glucose, zout) uit China, met een algemeen Chinees gezondheidscertificaat.
+  // Opbouw zoals een echt AI-voorstel; namen en nummers zijn verzonnen.
+  const PANKO = {
+    declaratieType: v('LNV', 'middel'), bol: v('TESTBL0000PANKO'), bestemming: v('Import', 'middel'),
+    exporteur: { naam: 'TEST TRADING CO.,LTD.', adres: '1 Teststraat', plaats: 'QINGDAO', land: 'CN', erkenningsnummer: '', bron: 'HC p.4', zekerheid: 'hoog' },
+    importeur: { naam: 'EUROFOODLINK B.V.', adres: 'Waalhaven 10', plaats: 'Rotterdam', land: 'NL', erkenningsnummer: '', bron: 'HC p.4', zekerheid: 'hoog' },
+    grenscontrolepost: v('Rotterdam (NLRTM1)', 'middel'), landOorsprong: v('CN'), landLading: v('CN'),
+    gecertificeerdVoor: v('Human consumption'), transportconditie: v('Ambient', 'middel'), vervoermiddel: v('Vessel'),
+    totaalColli: v('1950'), totaalNettoGewicht: v('19500'), totaalBrutoGewicht: v('19890'),
+    containers: [{ containernummer: 'CSQU3054383', zegelnummer: 'SEAL0002', bron: 'B/L p.3' }],
+    documenten: [{ type: 'HC', identificatie: '000N00000000000001', datumAfgifte: '20-10-2026', landAfgifte: 'CN', bestand: 'panko.pdf', zekerheid: 'hoog' }],
+    goederen: [{ gnCode: '19059030', omschrijving: 'PANKO', brutoGewicht: '19890', nettoGewicht: '19500', aantalColli: '1950', verpakkingstype: 'Bag', batchnummer: 'TEST-01', erkenningsnummer: '3700/00000', bron: 'HC p.4', zekerheid: 'middel' }],
+    waarschuwingen: ['Panko is een product van niet-dierlijke oorsprong; controleer of een CHED-D nodig is.']
+  };
+  const p7 = await context.newPage();
+  p7.on('pageerror', (e) => fouten.push('p7: ' + e.message));
+  const laadPanko = async (json) => {
+    await p7.goto(URL_PB);
+    await p7.locator('#ggb-documentcheck-host').waitFor({ state: 'attached' });
+    await p7.locator('#tab-ai').click();
+    await p7.locator('#blok-hand:not([hidden])').waitFor();
+    await p7.locator('#json-in').fill(JSON.stringify(json));
+    await p7.locator('#json-verwerk').click();
+    await p7.locator('#keuringsplicht:not([data-status="onbekend"])').waitFor();
+  };
+  // 1. Voorstel zonder samenstelling (oude prompt): controleren, invullen pas na bevestiging
+  await laadPanko(PANKO);
+  assert.strictEqual(await p7.locator('#keuringsplicht').getAttribute('data-status'), 'controleren');
+  assert.ok(await p7.locator('#ai-fill').isDisabled(), 'niet invullen zolang de keuringsplicht niet zeker is');
+  // De declarant ziet: niets dierlijks -> geen GGB nodig
+  await p7.locator('select[data-dierlijk="0"]').selectOption('nee');
+  assert.strictEqual(await p7.locator('#keuringsplicht').getAttribute('data-status'), 'niet');
+  assert.ok(/Geen GGB nodig/.test(await p7.locator('#keuringsplicht').innerText()));
+  assert.ok(/Y930/.test(await p7.locator('#keuringsplicht').textContent()));
+  assert.ok(await p7.locator('#ai-fill').isDisabled(), 'invullen uitgeschakeld');
+  assert.ok(/Niet keuringsplichtig: geen GGB nodig/.test(await p7.locator('#ai-fill-hint').innerText()));
+  assert.ok(/Nee – geen GGB/.test(await p7.locator('#feiten').textContent()));
+  // Bewust toch een GGB maken kan, na bevestiging
+  p7.once('dialog', (d) => d.accept());
+  await p7.locator('button[data-kp="toch"]').click();
+  await p7.locator('button[data-kp="terug"]').waitFor();
+  assert.ok(!(await p7.locator('#ai-fill').isDisabled()), 'na "Toch een GGB maken" weer in te vullen');
+  // 2. Voorstel met de nieuwe prompt (samenstelling en oordeel van de AI): meteen "geen GGB nodig" als eerste aandachtspunt
+  await laadPanko(Object.assign({}, PANKO, { goederen: [Object.assign({}, PANKO.goederen[0], { ingredienten: 'wheat flour, yeast, glucose, salt', dierlijkeOorsprong: 'nee', houdbaar: 'ja', keuringsplicht: 'nee', keuringsplichtReden: 'Geen dierlijke bestanddelen; GN 1905 uit CN niet in bijlage I/II van 2019/1793' })] }));
+  assert.strictEqual(await p7.locator('#keuringsplicht').getAttribute('data-status'), 'niet');
+  assert.ok(await p7.locator('#ai-fill').isDisabled());
+  assert.ok((await p7.locator('.wrap').textContent()).includes('Niet keuringsplichtig: geen GGB nodig. Goederenitem 1 (GN 19059030)'));
+  await p7.locator('.wrap').screenshot({ path: path.join(os.tmpdir(), 'ggb-panko.png') }).catch(() => {});
+  // Garnalen uit India (eerste test) blijven gewoon in te vullen: keuringsplichtig CHED-P
+  assert.deepStrictEqual(fouten, []);
+
   console.log('\nE2E geslaagd');
 } finally {
   await context.close();
