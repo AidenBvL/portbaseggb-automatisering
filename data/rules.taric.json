@@ -3369,7 +3369,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 750 Regulation 2306/21; extractie 2026-09-15",
+  "bron": "TARIC 750 Regulation 2306/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-01-01",
   "geldigTot": null
@@ -3885,7 +3885,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 710 Regulation 0966/23; extractie 2026-09-15",
+  "bron": "TARIC 710 Regulation 0966/23; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-05-20",
   "geldigTot": null
@@ -3912,7 +3912,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
   "geldigTot": null
@@ -3944,7 +3944,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -7719,7 +7719,7 @@
     "tekst": "Importcontrole/sanctiemaatregel volgens TARIC (Import control (TARIC 762, Regulation 0263/22)). Documentcodes: N864, N954, Y984."
    }
   ],
-  "bron": "TARIC 762 Regulation 0263/22; extractie 2026-09-15",
+  "bron": "TARIC 762 Regulation 0263/22; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2026-06-24",
   "geldigTot": null
@@ -11494,7 +11494,7 @@
     "tekst": "Importcontrole/sanctiemaatregel volgens TARIC (Import control (TARIC 760, Regulation 0692/14)). Documentcodes: N864, N954, Y997."
    }
   ],
-  "bron": "TARIC 760 Regulation 0692/14; extractie 2026-09-15",
+  "bron": "TARIC 760 Regulation 0692/14; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2026-06-24",
   "geldigTot": null
@@ -11579,7 +11579,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
   "geldigTot": null
@@ -11668,7 +11668,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -11693,7 +11693,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
   "geldigTot": null
@@ -11722,7 +11722,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -11778,7 +11778,7 @@
     "tekst": "Import control - IAS (TARIC 712, Regulation 1422/25). Documentcodes: C065, Y942."
    }
   ],
-  "bron": "TARIC 712 Regulation 1422/25; extractie 2026-09-15",
+  "bron": "TARIC 712 Regulation 1422/25; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-08-07",
   "geldigTot": null
@@ -11808,7 +11808,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-08-06",
   "geldigTot": null
@@ -11834,7 +11834,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-08-06",
   "geldigTot": null
@@ -12417,480 +12417,9 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-FO-Regulation063221",
-  "naam": "Veterinary control – Faeröer (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "0201100021",
-   "0201100029",
-   "0201100092",
-   "0201100094",
-   "0201100097",
-   "0201100098",
-   "0201202021",
-   "0201202029",
-   "0201202092",
-   "0201202094",
-   "0201202097",
-   "0201202098",
-   "0201203021",
-   "0201203029",
-   "0201203092",
-   "0201203094",
-   "0201203097",
-   "0201203098",
-   "0201205021",
-   "0201205029",
-   "0201205092",
-   "0201205094",
-   "0201205097",
-   "0201205098",
-   "0201209011",
-   "0201209015",
-   "0201209091",
-   "0201209099",
-   "0201300031",
-   "0201300039",
-   "0201300041",
-   "0201300049",
-   "0201300090",
-   "0202100011",
-   "0202100015",
-   "0202100091",
-   "0202100099",
-   "0202201011",
-   "0202201015",
-   "0202201091",
-   "0202201099",
-   "0202203011",
-   "0202203015",
-   "0202203081",
-   "0202203082",
-   "0202203083",
-   "0202203084",
-   "0202203085",
-   "0202203086",
-   "0202203087",
-   "0202203088",
-   "0202205011",
-   "0202205015",
-   "0202205091",
-   "0202205099",
-   "0202209011",
-   "0202209015",
-   "0202209091",
-   "0202209099",
-   "0202301011",
-   "0202301015",
-   "0202301081",
-   "0202301082",
-   "0202301083",
-   "0202301084",
-   "0202301085",
-   "0202301086",
-   "0202301087",
-   "0202301088",
-   "0202305011",
-   "0202305015",
-   "0202305081",
-   "0202305082",
-   "0202305083",
-   "0202305084",
-   "0202305085",
-   "0202305086",
-   "0202305087",
-   "0202305088",
-   "0202309011",
-   "0202309015",
-   "0202309041",
-   "0202309042",
-   "0202309043",
-   "0202309044",
-   "0202309045",
-   "0202309046",
-   "0202309047",
-   "0202309048",
-   "0202309070",
-   "0202309075",
-   "0202309080",
-   "0202309090",
-   "02031110",
-   "02031190",
-   "02031211",
-   "02031219",
-   "02031290",
-   "02031911",
-   "02031913",
-   "02031915",
-   "02031955",
-   "02031959",
-   "02031990",
-   "02032110",
-   "02032190",
-   "02032211",
-   "02032219",
-   "02032290",
-   "02032911",
-   "02032913",
-   "02032915",
-   "02032955",
-   "02032959",
-   "02032990",
-   "02041000",
-   "02042100",
-   "02042210",
-   "02042230",
-   "02042250",
-   "02042290",
-   "02042300",
-   "02043000",
-   "02044100",
-   "02044210",
-   "02044230",
-   "02044250",
-   "02044290",
-   "02044310",
-   "02044390",
-   "02045011",
-   "02045013",
-   "02045015",
-   "02045019",
-   "02045031",
-   "02045039",
-   "02045051",
-   "02045053",
-   "02045055",
-   "02045059",
-   "02045071",
-   "02045079",
-   "02050020",
-   "02050080",
-   "02061010",
-   "02061095",
-   "02061098",
-   "02062100",
-   "02062200",
-   "02062910",
-   "02062991",
-   "02062999",
-   "02063000",
-   "02064100",
-   "02064900",
-   "02068010",
-   "02068091",
-   "02068099",
-   "02069010",
-   "02069091",
-   "02069099",
-   "02071110",
-   "02071130",
-   "02071190",
-   "02071210",
-   "02071290",
-   "02071310",
-   "02071320",
-   "02071330",
-   "02071340",
-   "02071350",
-   "02071360",
-   "02071370",
-   "02071391",
-   "02071399",
-   "02071410",
-   "02071420",
-   "02071430",
-   "02071440",
-   "02071450",
-   "02071460",
-   "02071470",
-   "02071491",
-   "02071499",
-   "02072410",
-   "02072490",
-   "02072510",
-   "02072590",
-   "02072610",
-   "02072620",
-   "02072630",
-   "02072640",
-   "02072650",
-   "02072660",
-   "02072670",
-   "02072680",
-   "02072691",
-   "02072699",
-   "02072710",
-   "02072720",
-   "02072730",
-   "02072740",
-   "02072750",
-   "02072760",
-   "02072770",
-   "02072780",
-   "02072791",
-   "02072799",
-   "02074120",
-   "02074130",
-   "02074180",
-   "02074230",
-   "02074280",
-   "02074300",
-   "02074410",
-   "02074421",
-   "02074431",
-   "02074441",
-   "02074451",
-   "02074461",
-   "02074471",
-   "02074481",
-   "02074491",
-   "02074499",
-   "02074510",
-   "02074521",
-   "02074531",
-   "02074541",
-   "02074551",
-   "02074561",
-   "02074571",
-   "02074581",
-   "02074593",
-   "02074595",
-   "02074599",
-   "02075110",
-   "02075190",
-   "02075210",
-   "02075290",
-   "02075300",
-   "02075410",
-   "02075421",
-   "02075431",
-   "02075441",
-   "02075451",
-   "02075461",
-   "02075471",
-   "02075481",
-   "02075491",
-   "02075499",
-   "02075510",
-   "02075521",
-   "02075531",
-   "02075541",
-   "02075551",
-   "02075561",
-   "02075571",
-   "02075581",
-   "02075593",
-   "02075595",
-   "02075599",
-   "02076005",
-   "02076010",
-   "02076021",
-   "02076031",
-   "02076041",
-   "02076051",
-   "02076061",
-   "02076081",
-   "02076091",
-   "02076099",
-   "02081010",
-   "02081090",
-   "02083000",
-   "02084010",
-   "02084020",
-   "02084080",
-   "02085000",
-   "02086000",
-   "02089010",
-   "02089030",
-   "02089060",
-   "02089070",
-   "02089098",
-   "02091011",
-   "02091019",
-   "02091090",
-   "02099000",
-   "02101111",
-   "02101119",
-   "02101131",
-   "02101139",
-   "02101190",
-   "02101211",
-   "02101219",
-   "02101290",
-   "02101910",
-   "02101920",
-   "02101930",
-   "02101940",
-   "02101950",
-   "02101960",
-   "02101970",
-   "02101981",
-   "02101989",
-   "02101990",
-   "0210201010",
-   "0210201090",
-   "0210209011",
-   "0210209015",
-   "0210209091",
-   "0210209099",
-   "02109100",
-   "02109210",
-   "02109291",
-   "02109292",
-   "02109299",
-   "02109300",
-   "02109910",
-   "02109921",
-   "02109929",
-   "02109931",
-   "0210993911",
-   "0210993919",
-   "0210993990",
-   "02109941",
-   "02109949",
-   "0210995110",
-   "0210995190",
-   "0210995910",
-   "0210995990",
-   "02109971",
-   "02109979",
-   "02109985",
-   "0210999010",
-   "0210999090",
-   "05021000",
-   "0504000010",
-   "0504000090",
-   "05061000",
-   "05069000",
-   "05071000",
-   "05079000",
-   "05111000",
-   "0511998510",
-   "0511998520",
-   "1212999510",
-   "15011010",
-   "15011090",
-   "15012010",
-   "15012090",
-   "15019000",
-   "15021010",
-   "15021090",
-   "15029010",
-   "15029090",
-   "15030011",
-   "15030019",
-   "15030030",
-   "15030090",
-   "15041010",
-   "15041091",
-   "15041099",
-   "15042010",
-   "15042090",
-   "1504301010",
-   "1504301091",
-   "1504301099",
-   "15043090",
-   "15050010",
-   "15050090",
-   "15060000",
-   "15161010",
-   "15161090",
-   "15171010",
-   "15179010",
-   "15219091",
-   "15219099",
-   "15220010",
-   "16010010",
-   "16010091",
-   "16010099",
-   "16021000",
-   "16022010",
-   "16022090",
-   "16023111",
-   "16023119",
-   "16023180",
-   "16023211",
-   "16023219",
-   "16023230",
-   "16023290",
-   "16023921",
-   "16023929",
-   "16023985",
-   "16024110",
-   "16024190",
-   "16024210",
-   "16024290",
-   "16024911",
-   "16024913",
-   "16024915",
-   "16024919",
-   "16024930",
-   "16024950",
-   "16024990",
-   "16025010",
-   "16025031",
-   "16025095",
-   "16029010",
-   "16029031",
-   "16029051",
-   "16029061",
-   "16029069",
-   "16029091",
-   "16029095",
-   "16029099",
-   "23091013",
-   "23091015",
-   "23091019",
-   "23091033",
-   "23091039",
-   "23091053",
-   "23091059",
-   "23091070",
-   "23099010",
-   "23099033",
-   "23099035",
-   "23099039",
-   "23099043",
-   "23099049",
-   "23099053",
-   "23099059",
-   "23099070",
-   "35011010",
-   "35011050",
-   "35011090",
-   "35021110",
-   "35021190",
-   "35021910",
-   "35021990",
-   "35022010",
-   "35022091",
-   "35022099",
-   "35030010",
-   "51011100",
-   "51011900"
-  ],
-  "animo": "*",
-  "landen": [
-   "FO"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058, Y170, Y171, Y174, Y175, Y176, Y177."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2024-08-01",
   "geldigTot": null
  },
  {
@@ -13359,7 +12888,478 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2024-08-01",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-FO-Regulation063221",
+  "naam": "Veterinary control – Faeröer (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "0201100021",
+   "0201100029",
+   "0201100092",
+   "0201100094",
+   "0201100097",
+   "0201100098",
+   "0201202021",
+   "0201202029",
+   "0201202092",
+   "0201202094",
+   "0201202097",
+   "0201202098",
+   "0201203021",
+   "0201203029",
+   "0201203092",
+   "0201203094",
+   "0201203097",
+   "0201203098",
+   "0201205021",
+   "0201205029",
+   "0201205092",
+   "0201205094",
+   "0201205097",
+   "0201205098",
+   "0201209011",
+   "0201209015",
+   "0201209091",
+   "0201209099",
+   "0201300031",
+   "0201300039",
+   "0201300041",
+   "0201300049",
+   "0201300090",
+   "0202100011",
+   "0202100015",
+   "0202100091",
+   "0202100099",
+   "0202201011",
+   "0202201015",
+   "0202201091",
+   "0202201099",
+   "0202203011",
+   "0202203015",
+   "0202203081",
+   "0202203082",
+   "0202203083",
+   "0202203084",
+   "0202203085",
+   "0202203086",
+   "0202203087",
+   "0202203088",
+   "0202205011",
+   "0202205015",
+   "0202205091",
+   "0202205099",
+   "0202209011",
+   "0202209015",
+   "0202209091",
+   "0202209099",
+   "0202301011",
+   "0202301015",
+   "0202301081",
+   "0202301082",
+   "0202301083",
+   "0202301084",
+   "0202301085",
+   "0202301086",
+   "0202301087",
+   "0202301088",
+   "0202305011",
+   "0202305015",
+   "0202305081",
+   "0202305082",
+   "0202305083",
+   "0202305084",
+   "0202305085",
+   "0202305086",
+   "0202305087",
+   "0202305088",
+   "0202309011",
+   "0202309015",
+   "0202309041",
+   "0202309042",
+   "0202309043",
+   "0202309044",
+   "0202309045",
+   "0202309046",
+   "0202309047",
+   "0202309048",
+   "0202309070",
+   "0202309075",
+   "0202309080",
+   "0202309090",
+   "02031110",
+   "02031190",
+   "02031211",
+   "02031219",
+   "02031290",
+   "02031911",
+   "02031913",
+   "02031915",
+   "02031955",
+   "02031959",
+   "02031990",
+   "02032110",
+   "02032190",
+   "02032211",
+   "02032219",
+   "02032290",
+   "02032911",
+   "02032913",
+   "02032915",
+   "02032955",
+   "02032959",
+   "02032990",
+   "02041000",
+   "02042100",
+   "02042210",
+   "02042230",
+   "02042250",
+   "02042290",
+   "02042300",
+   "02043000",
+   "02044100",
+   "02044210",
+   "02044230",
+   "02044250",
+   "02044290",
+   "02044310",
+   "02044390",
+   "02045011",
+   "02045013",
+   "02045015",
+   "02045019",
+   "02045031",
+   "02045039",
+   "02045051",
+   "02045053",
+   "02045055",
+   "02045059",
+   "02045071",
+   "02045079",
+   "02050020",
+   "02050080",
+   "02061010",
+   "02061095",
+   "02061098",
+   "02062100",
+   "02062200",
+   "02062910",
+   "02062991",
+   "02062999",
+   "02063000",
+   "02064100",
+   "02064900",
+   "02068010",
+   "02068091",
+   "02068099",
+   "02069010",
+   "02069091",
+   "02069099",
+   "02071110",
+   "02071130",
+   "02071190",
+   "02071210",
+   "02071290",
+   "02071310",
+   "02071320",
+   "02071330",
+   "02071340",
+   "02071350",
+   "02071360",
+   "02071370",
+   "02071391",
+   "02071399",
+   "02071410",
+   "02071420",
+   "02071430",
+   "02071440",
+   "02071450",
+   "02071460",
+   "02071470",
+   "02071491",
+   "02071499",
+   "02072410",
+   "02072490",
+   "02072510",
+   "02072590",
+   "02072610",
+   "02072620",
+   "02072630",
+   "02072640",
+   "02072650",
+   "02072660",
+   "02072670",
+   "02072680",
+   "02072691",
+   "02072699",
+   "02072710",
+   "02072720",
+   "02072730",
+   "02072740",
+   "02072750",
+   "02072760",
+   "02072770",
+   "02072780",
+   "02072791",
+   "02072799",
+   "02074120",
+   "02074130",
+   "02074180",
+   "02074230",
+   "02074280",
+   "02074300",
+   "02074410",
+   "02074421",
+   "02074431",
+   "02074441",
+   "02074451",
+   "02074461",
+   "02074471",
+   "02074481",
+   "02074491",
+   "02074499",
+   "02074510",
+   "02074521",
+   "02074531",
+   "02074541",
+   "02074551",
+   "02074561",
+   "02074571",
+   "02074581",
+   "02074593",
+   "02074595",
+   "02074599",
+   "02075110",
+   "02075190",
+   "02075210",
+   "02075290",
+   "02075300",
+   "02075410",
+   "02075421",
+   "02075431",
+   "02075441",
+   "02075451",
+   "02075461",
+   "02075471",
+   "02075481",
+   "02075491",
+   "02075499",
+   "02075510",
+   "02075521",
+   "02075531",
+   "02075541",
+   "02075551",
+   "02075561",
+   "02075571",
+   "02075581",
+   "02075593",
+   "02075595",
+   "02075599",
+   "02076005",
+   "02076010",
+   "02076021",
+   "02076031",
+   "02076041",
+   "02076051",
+   "02076061",
+   "02076081",
+   "02076091",
+   "02076099",
+   "02081010",
+   "02081090",
+   "02083000",
+   "02084010",
+   "02084020",
+   "02084080",
+   "02085000",
+   "02086000",
+   "02089010",
+   "02089030",
+   "02089060",
+   "02089070",
+   "02089098",
+   "02091011",
+   "02091019",
+   "02091090",
+   "02099000",
+   "02101111",
+   "02101119",
+   "02101131",
+   "02101139",
+   "02101190",
+   "02101211",
+   "02101219",
+   "02101290",
+   "02101910",
+   "02101920",
+   "02101930",
+   "02101940",
+   "02101950",
+   "02101960",
+   "02101970",
+   "02101981",
+   "02101989",
+   "02101990",
+   "0210201010",
+   "0210201090",
+   "0210209011",
+   "0210209015",
+   "0210209091",
+   "0210209099",
+   "02109100",
+   "02109210",
+   "02109291",
+   "02109292",
+   "02109299",
+   "02109300",
+   "02109910",
+   "02109921",
+   "02109929",
+   "02109931",
+   "0210993911",
+   "0210993919",
+   "0210993990",
+   "02109941",
+   "02109949",
+   "0210995110",
+   "0210995190",
+   "0210995910",
+   "0210995990",
+   "02109971",
+   "02109979",
+   "02109985",
+   "0210999010",
+   "0210999090",
+   "05021000",
+   "0504000010",
+   "0504000090",
+   "05061000",
+   "05069000",
+   "05071000",
+   "05079000",
+   "05111000",
+   "0511998510",
+   "0511998520",
+   "1212999510",
+   "15011010",
+   "15011090",
+   "15012010",
+   "15012090",
+   "15019000",
+   "15021010",
+   "15021090",
+   "15029010",
+   "15029090",
+   "15030011",
+   "15030019",
+   "15030030",
+   "15030090",
+   "15041010",
+   "15041091",
+   "15041099",
+   "15042010",
+   "15042090",
+   "1504301010",
+   "1504301091",
+   "1504301099",
+   "15043090",
+   "15050010",
+   "15050090",
+   "15060000",
+   "15161010",
+   "15161090",
+   "15171010",
+   "15179010",
+   "15219091",
+   "15219099",
+   "15220010",
+   "16010010",
+   "16010091",
+   "16010099",
+   "16021000",
+   "16022010",
+   "16022090",
+   "16023111",
+   "16023119",
+   "16023180",
+   "16023211",
+   "16023219",
+   "16023230",
+   "16023290",
+   "16023921",
+   "16023929",
+   "16023985",
+   "16024110",
+   "16024190",
+   "16024210",
+   "16024290",
+   "16024911",
+   "16024913",
+   "16024915",
+   "16024919",
+   "16024930",
+   "16024950",
+   "16024990",
+   "16025010",
+   "16025031",
+   "16025095",
+   "16029010",
+   "16029031",
+   "16029051",
+   "16029061",
+   "16029069",
+   "16029091",
+   "16029095",
+   "16029099",
+   "23091013",
+   "23091015",
+   "23091019",
+   "23091033",
+   "23091039",
+   "23091053",
+   "23091059",
+   "23091070",
+   "23099010",
+   "23099033",
+   "23099035",
+   "23099039",
+   "23099043",
+   "23099049",
+   "23099053",
+   "23099059",
+   "23099070",
+   "35011010",
+   "35011050",
+   "35011090",
+   "35021110",
+   "35021190",
+   "35021910",
+   "35021990",
+   "35022010",
+   "35022091",
+   "35022099",
+   "35030010",
+   "51011100",
+   "51011900"
+  ],
+  "animo": "*",
+  "landen": [
+   "FO"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058, Y170, Y171, Y174, Y175, Y176, Y177."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -13946,7 +13946,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -13977,7 +13977,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 475, Regulation 0139/81). Documentcodes: A007."
    }
   ],
-  "bron": "TARIC 475 Regulation 0139/81; extractie 2026-09-15",
+  "bron": "TARIC 475 Regulation 0139/81; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2015-01-01",
   "geldigTot": null
@@ -14004,7 +14004,7 @@
     "tekst": "Import control on seal products (TARIC 746, Regulation 1850/15). Documentcodes: C679, C680, C683."
    }
   ],
-  "bron": "TARIC 746 Regulation 1850/15; extractie 2026-09-15",
+  "bron": "TARIC 746 Regulation 1850/15; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2015-10-18",
   "geldigTot": null
@@ -14098,7 +14098,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
   "geldigTot": null
@@ -14178,7 +14178,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -14286,7 +14286,7 @@
     "tekst": "Import control on seal products (TARIC 746, Regulation 1850/15). Documentcodes: C679, C680, C683, Y032."
    }
   ],
-  "bron": "TARIC 746 Regulation 1850/15; extractie 2026-09-15",
+  "bron": "TARIC 746 Regulation 1850/15; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2015-10-18",
   "geldigTot": null
@@ -15130,7 +15130,7 @@
     "tekst": "Invoerverbod volgens TARIC (Import prohibition (TARIC 277, Regulation 1548/17))."
    }
   ],
-  "bron": "TARIC 277 Regulation 1548/17; extractie 2026-09-15",
+  "bron": "TARIC 277 Regulation 1548/17; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2017-09-16",
   "geldigTot": null
@@ -15156,7 +15156,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
   "geldigTot": null
@@ -15189,7 +15189,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -15828,7 +15828,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 719 Regulation 1005/08; extractie 2026-09-15",
+  "bron": "TARIC 719 Regulation 1005/08; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2013-12-11",
   "geldigTot": "2027-01-09"
@@ -15874,7 +15874,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
   "geldigTot": null
@@ -15983,7 +15983,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -16598,7 +16598,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 719 Regulation 1005/08; extractie 2026-09-15",
+  "bron": "TARIC 719 Regulation 1005/08; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2026-01-10",
   "geldigTot": null
@@ -16638,7 +16638,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 2833/23). Documentcodes: C041, C047, C092."
    }
   ],
-  "bron": "TARIC 465 Regulation 2833/23; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 2833/23; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-01-09",
   "geldigTot": null
@@ -16676,7 +16676,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 1984/03). Documentcodes: C039, C042."
    }
   ],
-  "bron": "TARIC 465 Regulation 1984/03; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 1984/03; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-04-01",
   "geldigTot": null
@@ -16719,7 +16719,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 1984/03). Documentcodes: C040, C043, Y910."
    }
   ],
-  "bron": "TARIC 465 Regulation 1984/03; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 1984/03; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-04-01",
   "geldigTot": null
@@ -16947,7 +16947,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
   "geldigTot": null
@@ -17126,7 +17126,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -17153,7 +17153,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 1368/06). Documentcodes: C641."
    }
   ],
-  "bron": "TARIC 465 Regulation 1368/06; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 1368/06; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2012-01-01",
   "geldigTot": null
@@ -17667,7 +17667,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
   "geldigTot": null
@@ -18233,7 +18233,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -18417,7 +18417,7 @@
     "tekst": "Importcontrole/sanctiemaatregel volgens TARIC (Import control (TARIC 762, Regulation 0833/14)). Documentcodes: L142, L143, Y859, Y874."
    }
   ],
-  "bron": "TARIC 762 Regulation 0833/14; extractie 2026-09-15",
+  "bron": "TARIC 762 Regulation 0833/14; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-12-19",
   "geldigTot": "2027-12-31"
@@ -18615,7 +18615,7 @@
     "tekst": "Importcontrole/sanctiemaatregel volgens TARIC (Import control (TARIC 760, Regulation 0765/06)). Documentcodes: L152, Y727, Y728, Y870."
    }
   ],
-  "bron": "TARIC 760 Regulation 0765/06; extractie 2026-09-15",
+  "bron": "TARIC 760 Regulation 0765/06; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-02-25",
   "geldigTot": null
@@ -18648,7 +18648,7 @@
     "tekst": "Import control (TARIC 707, Regulation 0478/22). Documentcodes: Y127."
    }
   ],
-  "bron": "TARIC 707 Regulation 0478/22; extractie 2026-09-15",
+  "bron": "TARIC 707 Regulation 0478/22; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-03-01",
   "geldigTot": "2026-12-31"
@@ -18681,7 +18681,7 @@
     "tekst": "Invoerverbod volgens TARIC (Import prohibition (TARIC 277, Regulation 0478/22))."
    }
   ],
-  "bron": "TARIC 277 Regulation 0478/22; extractie 2026-09-15",
+  "bron": "TARIC 277 Regulation 0478/22; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-03-01",
   "geldigTot": "2026-12-31"
@@ -18881,7 +18881,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -19081,7 +19081,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -19153,7 +19153,7 @@
     "tekst": "Import control on cat and dog fur (TARIC 745, Regulation 1523/07). Documentcodes: Y922."
    }
   ],
-  "bron": "TARIC 745 Regulation 1523/07; extractie 2026-09-15",
+  "bron": "TARIC 745 Regulation 1523/07; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2009-08-15",
   "geldigTot": null
@@ -19169,6 +19169,8 @@
    "0508009010",
    "0508009020",
    "05100000",
+   "13012000",
+   "13019000",
    "15171090",
    "15179093",
    "1517909930",
@@ -19229,7 +19231,11 @@
    "30019091",
    "30019098",
    "30021200",
+   "30021300",
+   "30021400",
+   "30021500",
    "3002490010",
+   "3002490020",
    "3002490081",
    "30025100",
    "30025900",
@@ -19295,7 +19301,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
   "geldigTot": null
@@ -19322,6 +19328,8 @@
    "09012200",
    "09019010",
    "09019090",
+   "13012000",
+   "13019000",
    "15171090",
    "15179093",
    "1517909930",
@@ -19349,13 +19357,6 @@
    "19022030",
    "19022091",
    "19022099",
-   "21031000",
-   "21032000",
-   "21033010",
-   "21033090",
-   "21039010",
-   "21039030",
-   "21039090",
    "21050010",
    "21050091",
    "21050099",
@@ -19374,7 +19375,11 @@
    "30019091",
    "30019098",
    "30021200",
+   "30021300",
+   "30021400",
+   "30021500",
    "3002490010",
+   "3002490020",
    "3002490081",
    "30025100",
    "30025900",
@@ -19440,7 +19445,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -19467,6 +19472,8 @@
    "09012200",
    "09019010",
    "09019090",
+   "13012000",
+   "13019000",
    "15171090",
    "15179093",
    "1517909930",
@@ -19519,7 +19526,11 @@
    "30019091",
    "30019098",
    "30021200",
+   "30021300",
+   "30021400",
+   "30021500",
    "3002490010",
+   "3002490020",
    "3002490081",
    "30025100",
    "30025900",
@@ -19585,7 +19596,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -19601,6 +19612,8 @@
    "0508009010",
    "0508009020",
    "05100000",
+   "13012000",
+   "13019000",
    "15171090",
    "15179093",
    "1517909930",
@@ -19636,7 +19649,11 @@
    "30019091",
    "30019098",
    "30021200",
+   "30021300",
+   "30021400",
+   "30021500",
    "3002490010",
+   "3002490020",
    "3002490081",
    "30025100",
    "30025900",
@@ -19709,7 +19726,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -19742,7 +19759,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -19773,13 +19790,6 @@
    "19022030",
    "19022091",
    "19022099",
-   "21031000",
-   "21032000",
-   "21033010",
-   "21033090",
-   "21039010",
-   "21039030",
-   "21039090",
    "21050010",
    "21050091",
    "21050099",
@@ -19801,7 +19811,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
   "geldigTot": null
@@ -19827,13 +19837,6 @@
    "19022030",
    "19022091",
    "19022099",
-   "21031000",
-   "21032000",
-   "21033010",
-   "21033090",
-   "21039010",
-   "21039030",
-   "21039090",
    "21050010",
    "21050091",
    "21050099",
@@ -19862,7 +19865,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -19961,7 +19964,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -19990,7 +19993,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -20215,7 +20218,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -20366,7 +20369,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -20437,7 +20440,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -20469,7 +20472,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -20621,34 +20624,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2025-10-29",
-  "geldigTot": null
- },
- {
-  "id": "taric-415-CA-Regulation207219",
-  "naam": "Official control - plants – Canada (Regulation 2072/19)",
-  "type": "LNV",
-  "gn": [
-   "06042090",
-   "1404900010",
-   "1404900090"
-  ],
-  "animo": "*",
-  "landen": [
-   "CA"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "PHYTO",
-    "niveau": "verplicht",
-    "opmerking": "Officiële controle planten: fytosanitair certificaat en GGB-PP (CHED-PP, C085) vereist. Vrijstellingscodes: Y146, Y171, Y979."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -20675,7 +20651,34 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2025-10-29",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-415-CA-Regulation207219",
+  "naam": "Official control - plants – Canada (Regulation 2072/19)",
+  "type": "LNV",
+  "gn": [
+   "06042090",
+   "1404900010",
+   "1404900090"
+  ],
+  "animo": "*",
+  "landen": [
+   "CA"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "PHYTO",
+    "niveau": "verplicht",
+    "opmerking": "Officiële controle planten: fytosanitair certificaat en GGB-PP (CHED-PP, C085) vereist. Vrijstellingscodes: Y146, Y171, Y979."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -20716,7 +20719,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -21125,7 +21128,7 @@
     "tekst": "Invoerverbod volgens TARIC (Import prohibition (TARIC 277, Regulation 0285/18))."
    }
   ],
-  "bron": "TARIC 277 Regulation 0285/18; extractie 2026-09-15",
+  "bron": "TARIC 277 Regulation 0285/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2018-02-28",
   "geldigTot": null
@@ -21252,21 +21255,21 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-08-12",
   "geldigTot": null
  },
  {
-  "id": "taric-465-AE-Regulation076120",
-  "naam": "Restriction on entry into free circulation – Verenigde Arabische Emiraten (Regulation 0761/20)",
+  "id": "taric-465-TW-Regulation076120",
+  "naam": "Restriction on entry into free circulation – Taiwan (Regulation 0761/20)",
   "type": "*",
   "gn": [
    "07032000"
   ],
   "animo": "*",
   "landen": [
-   "AE"
+   "TW"
   ],
   "landenExclude": [],
   "documenten": [],
@@ -21276,55 +21279,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0761/20). Documentcodes: U004."
    }
   ],
-  "bron": "TARIC 465 Regulation 0761/20; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2021-06-01",
-  "geldigTot": null
- },
- {
-  "id": "taric-465-VN-Regulation076120",
-  "naam": "Restriction on entry into free circulation – Vietnam (Regulation 0761/20)",
-  "type": "*",
-  "gn": [
-   "07032000"
-  ],
-  "animo": "*",
-  "landen": [
-   "VN"
-  ],
-  "landenExclude": [],
-  "documenten": [],
-  "meldingen": [
-   {
-    "niveau": "info",
-    "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0761/20). Documentcodes: U004."
-   }
-  ],
-  "bron": "TARIC 465 Regulation 0761/20; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2021-06-01",
-  "geldigTot": null
- },
- {
-  "id": "taric-465-LB-Regulation076120",
-  "naam": "Restriction on entry into free circulation – Libanon (Regulation 0761/20)",
-  "type": "*",
-  "gn": [
-   "07032000"
-  ],
-  "animo": "*",
-  "landen": [
-   "LB"
-  ],
-  "landenExclude": [],
-  "documenten": [],
-  "meldingen": [
-   {
-    "niveau": "info",
-    "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0761/20). Documentcodes: U004."
-   }
-  ],
-  "bron": "TARIC 465 Regulation 0761/20; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0761/20; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2021-06-01",
   "geldigTot": null
@@ -21348,7 +21303,55 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0761/20). Documentcodes: U004."
    }
   ],
-  "bron": "TARIC 465 Regulation 0761/20; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0761/20; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2021-06-01",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-465-VN-Regulation076120",
+  "naam": "Restriction on entry into free circulation – Vietnam (Regulation 0761/20)",
+  "type": "*",
+  "gn": [
+   "07032000"
+  ],
+  "animo": "*",
+  "landen": [
+   "VN"
+  ],
+  "landenExclude": [],
+  "documenten": [],
+  "meldingen": [
+   {
+    "niveau": "info",
+    "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0761/20). Documentcodes: U004."
+   }
+  ],
+  "bron": "TARIC 465 Regulation 0761/20; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2021-06-01",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-465-LB-Regulation076120",
+  "naam": "Restriction on entry into free circulation – Libanon (Regulation 0761/20)",
+  "type": "*",
+  "gn": [
+   "07032000"
+  ],
+  "animo": "*",
+  "landen": [
+   "LB"
+  ],
+  "landenExclude": [],
+  "documenten": [],
+  "meldingen": [
+   {
+    "niveau": "info",
+    "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0761/20). Documentcodes: U004."
+   }
+  ],
+  "bron": "TARIC 465 Regulation 0761/20; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2021-06-01",
   "geldigTot": null
@@ -21372,21 +21375,21 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0761/20). Documentcodes: U004."
    }
   ],
-  "bron": "TARIC 465 Regulation 0761/20; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0761/20; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2021-06-01",
   "geldigTot": null
  },
  {
-  "id": "taric-465-TW-Regulation076120",
-  "naam": "Restriction on entry into free circulation – Taiwan (Regulation 0761/20)",
+  "id": "taric-465-AE-Regulation076120",
+  "naam": "Restriction on entry into free circulation – Verenigde Arabische Emiraten (Regulation 0761/20)",
   "type": "*",
   "gn": [
    "07032000"
   ],
   "animo": "*",
   "landen": [
-   "TW"
+   "AE"
   ],
   "landenExclude": [],
   "documenten": [],
@@ -21396,9 +21399,84 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0761/20). Documentcodes: U004."
    }
   ],
-  "bron": "TARIC 465 Regulation 0761/20; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0761/20; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2021-06-01",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-731-LK-Regulation179319",
+  "naam": "Import control – Sri Lanka (Regulation 1793/19)",
+  "type": "LNV",
+  "gn": [
+   "0708200010",
+   "0709999035",
+   "0710220010",
+   "09042110",
+   "0904219020",
+   "0904220011",
+   "0904220019",
+   "1211908660",
+   "20059910",
+   "2005998094"
+  ],
+  "animo": "*",
+  "landen": [
+   "LK"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "OFFCERT",
+    "niveau": "aandacht",
+    "opmerking": "Product/land valt onder Uitv. Ver. (EU) 2019/1793 (GGB-D, C678 vereist). Bijlage I: alleen GGB-D en verhoogde controlefrequentie. Bijlage II: daarnaast officieel certificaat (bijlage IV) én analyseverslag. Controleer in welke bijlage de combinatie staat."
+   },
+   {
+    "type": "LAB",
+    "niveau": "aandacht",
+    "verwijstNaar": "OFFCERT",
+    "opmerking": "Alleen bij bijlage II van Ver. (EU) 2019/1793: analyseverslag van een geaccrediteerd laboratorium dat verwijst naar het officieel certificaat."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2025-03-15",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-731-KE-Regulation179319",
+  "naam": "Import control – Kenia (Regulation 1793/19)",
+  "type": "LNV",
+  "gn": [
+   "0708200010",
+   "0708200020",
+   "0708200080",
+   "0709609920",
+   "0710805920"
+  ],
+  "animo": "*",
+  "landen": [
+   "KE"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "OFFCERT",
+    "niveau": "aandacht",
+    "opmerking": "Product/land valt onder Uitv. Ver. (EU) 2019/1793 (GGB-D, C678 vereist). Bijlage I: alleen GGB-D en verhoogde controlefrequentie. Bijlage II: daarnaast officieel certificaat (bijlage IV) én analyseverslag. Controleer in welke bijlage de combinatie staat."
+   },
+   {
+    "type": "LAB",
+    "niveau": "aandacht",
+    "verwijstNaar": "OFFCERT",
+    "opmerking": "Alleen bij bijlage II van Ver. (EU) 2019/1793: analyseverslag van een geaccrediteerd laboratorium dat verwijst naar het officieel certificaat."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2025-03-15",
   "geldigTot": null
  },
  {
@@ -21576,82 +21654,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2025-03-15",
-  "geldigTot": null
- },
- {
-  "id": "taric-731-LK-Regulation179319",
-  "naam": "Import control – Sri Lanka (Regulation 1793/19)",
-  "type": "LNV",
-  "gn": [
-   "0708200010",
-   "0709999035",
-   "0710220010",
-   "09042110",
-   "0904219020",
-   "0904220011",
-   "0904220019",
-   "1211908660",
-   "20059910",
-   "2005998094"
-  ],
-  "animo": "*",
-  "landen": [
-   "LK"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "OFFCERT",
-    "niveau": "aandacht",
-    "opmerking": "Product/land valt onder Uitv. Ver. (EU) 2019/1793 (GGB-D, C678 vereist). Bijlage I: alleen GGB-D en verhoogde controlefrequentie. Bijlage II: daarnaast officieel certificaat (bijlage IV) én analyseverslag. Controleer in welke bijlage de combinatie staat."
-   },
-   {
-    "type": "LAB",
-    "niveau": "aandacht",
-    "verwijstNaar": "OFFCERT",
-    "opmerking": "Alleen bij bijlage II van Ver. (EU) 2019/1793: analyseverslag van een geaccrediteerd laboratorium dat verwijst naar het officieel certificaat."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2025-03-15",
-  "geldigTot": null
- },
- {
-  "id": "taric-731-KE-Regulation179319",
-  "naam": "Import control – Kenia (Regulation 1793/19)",
-  "type": "LNV",
-  "gn": [
-   "0708200010",
-   "0708200020",
-   "0708200080",
-   "0709609920",
-   "0710805920"
-  ],
-  "animo": "*",
-  "landen": [
-   "KE"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "OFFCERT",
-    "niveau": "aandacht",
-    "opmerking": "Product/land valt onder Uitv. Ver. (EU) 2019/1793 (GGB-D, C678 vereist). Bijlage I: alleen GGB-D en verhoogde controlefrequentie. Bijlage II: daarnaast officieel certificaat (bijlage IV) én analyseverslag. Controleer in welke bijlage de combinatie staat."
-   },
-   {
-    "type": "LAB",
-    "niveau": "aandacht",
-    "verwijstNaar": "OFFCERT",
-    "opmerking": "Alleen bij bijlage II van Ver. (EU) 2019/1793: analyseverslag van een geaccrediteerd laboratorium dat verwijst naar het officieel certificaat."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -21684,7 +21687,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -21719,7 +21722,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -21750,7 +21753,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22041,7 +22044,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 722 Regulation 0256/24; extractie 2026-09-15",
+  "bron": "TARIC 722 Regulation 0256/24; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-02-07",
   "geldigTot": null
@@ -22104,7 +22107,39 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2025-03-15",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-731-RW-Regulation179319",
+  "naam": "Import control – Rwanda (Regulation 1793/19)",
+  "type": "LNV",
+  "gn": [
+   "0709609920",
+   "0710805920"
+  ],
+  "animo": "*",
+  "landen": [
+   "RW"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "OFFCERT",
+    "niveau": "aandacht",
+    "opmerking": "Product/land valt onder Uitv. Ver. (EU) 2019/1793 (GGB-D, C678 vereist). Bijlage I: alleen GGB-D en verhoogde controlefrequentie. Bijlage II: daarnaast officieel certificaat (bijlage IV) én analyseverslag. Controleer in welke bijlage de combinatie staat."
+   },
+   {
+    "type": "LAB",
+    "niveau": "aandacht",
+    "verwijstNaar": "OFFCERT",
+    "opmerking": "Alleen bij bijlage II van Ver. (EU) 2019/1793: analyseverslag van een geaccrediteerd laboratorium dat verwijst naar het officieel certificaat."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22140,7 +22175,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22175,39 +22210,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2025-03-15",
-  "geldigTot": null
- },
- {
-  "id": "taric-731-RW-Regulation179319",
-  "naam": "Import control – Rwanda (Regulation 1793/19)",
-  "type": "LNV",
-  "gn": [
-   "0709609920",
-   "0710805920"
-  ],
-  "animo": "*",
-  "landen": [
-   "RW"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "OFFCERT",
-    "niveau": "aandacht",
-    "opmerking": "Product/land valt onder Uitv. Ver. (EU) 2019/1793 (GGB-D, C678 vereist). Bijlage I: alleen GGB-D en verhoogde controlefrequentie. Bijlage II: daarnaast officieel certificaat (bijlage IV) én analyseverslag. Controleer in welke bijlage de combinatie staat."
-   },
-   {
-    "type": "LAB",
-    "niveau": "aandacht",
-    "verwijstNaar": "OFFCERT",
-    "opmerking": "Alleen bij bijlage II van Ver. (EU) 2019/1793: analyseverslag van een geaccrediteerd laboratorium dat verwijst naar het officieel certificaat."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22241,7 +22244,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22267,7 +22270,7 @@
     "tekst": "Invoerverbod volgens TARIC (Import prohibition (TARIC 277, Regulation 0625/20))."
    }
   ],
-  "bron": "TARIC 277 Regulation 0625/20; extractie 2026-09-15",
+  "bron": "TARIC 277 Regulation 0625/20; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2020-05-27",
   "geldigTot": null
@@ -22298,7 +22301,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22325,7 +22328,7 @@
     "tekst": "Compliance with the pre-export checks requirements (TARIC 730, Regulation 0949/15). Documentcodes: geen."
    }
   ],
-  "bron": "TARIC 730 Regulation 0949/15; extractie 2026-09-15",
+  "bron": "TARIC 730 Regulation 0949/15; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2015-07-10",
   "geldigTot": null
@@ -22393,7 +22396,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22461,7 +22464,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22525,7 +22528,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22602,7 +22605,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22632,7 +22635,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 2447/15). Documentcodes: C046, Y085."
    }
   ],
-  "bron": "TARIC 465 Regulation 2447/15; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 2447/15; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-01-01",
   "geldigTot": null
@@ -22654,7 +22657,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 1832/02). Documentcodes: A001."
    }
   ],
-  "bron": "TARIC 465 Regulation 1832/02; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 1832/02; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2003-10-01",
   "geldigTot": null
@@ -22685,7 +22688,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22716,7 +22719,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22748,7 +22751,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22777,7 +22780,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -22806,7 +22809,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -22887,7 +22890,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -22938,7 +22941,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -22995,7 +22998,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -23026,7 +23029,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -23058,7 +23061,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -23139,7 +23142,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -23185,7 +23188,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -23226,7 +23229,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -23258,7 +23261,7 @@
     "tekst": "Compliance with the pre-export checks requirements (TARIC 730, Regulation 0949/15). Documentcodes: geen."
    }
   ],
-  "bron": "TARIC 730 Regulation 0949/15; extractie 2026-09-15",
+  "bron": "TARIC 730 Regulation 0949/15; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2015-07-10",
   "geldigTot": null
@@ -23367,7 +23370,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 713 Decision 0884/11; extractie 2026-09-15",
+  "bron": "TARIC 713 Decision 0884/11; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2016-02-01",
   "geldigTot": null
@@ -23476,7 +23479,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 713 Decision 0884/11; extractie 2026-09-15",
+  "bron": "TARIC 713 Decision 0884/11; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2016-02-01",
   "geldigTot": null
@@ -23542,7 +23545,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 1237/16). Documentcodes: L001, Y036."
    }
   ],
-  "bron": "TARIC 465 Regulation 1237/16; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 1237/16; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2016-11-06",
   "geldigTot": null
@@ -23567,7 +23570,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 475, Regulation 2834/23). Documentcodes: A022."
    }
   ],
-  "bron": "TARIC 475 Regulation 2834/23; extractie 2026-09-15",
+  "bron": "TARIC 475 Regulation 2834/23; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-12-28",
   "geldigTot": null
@@ -23615,7 +23618,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -23650,7 +23653,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -23697,7 +23700,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -23748,7 +23751,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -23790,42 +23793,9 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2026-06-30",
-  "geldigTot": null
- },
- {
-  "id": "taric-731-NG-Regulation179319",
-  "naam": "Import control – Nigeria (Regulation 1793/19)",
-  "type": "LNV",
-  "gn": [
-   "12074090",
-   "2008191949",
-   "2008199949"
-  ],
-  "animo": "*",
-  "landen": [
-   "NG"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "OFFCERT",
-    "niveau": "aandacht",
-    "opmerking": "Product/land valt onder Uitv. Ver. (EU) 2019/1793 (GGB-D, C678 vereist). Bijlage I: alleen GGB-D en verhoogde controlefrequentie. Bijlage II: daarnaast officieel certificaat (bijlage IV) én analyseverslag. Controleer in welke bijlage de combinatie staat."
-   },
-   {
-    "type": "LAB",
-    "niveau": "aandacht",
-    "verwijstNaar": "OFFCERT",
-    "opmerking": "Alleen bij bijlage II van Ver. (EU) 2019/1793: analyseverslag van een geaccrediteerd laboratorium dat verwijst naar het officieel certificaat."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2025-03-15",
   "geldigTot": null
  },
  {
@@ -23856,7 +23826,40 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2025-03-15",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-731-NG-Regulation179319",
+  "naam": "Import control – Nigeria (Regulation 1793/19)",
+  "type": "LNV",
+  "gn": [
+   "12074090",
+   "2008191949",
+   "2008199949"
+  ],
+  "animo": "*",
+  "landen": [
+   "NG"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "OFFCERT",
+    "niveau": "aandacht",
+    "opmerking": "Product/land valt onder Uitv. Ver. (EU) 2019/1793 (GGB-D, C678 vereist). Bijlage I: alleen GGB-D en verhoogde controlefrequentie. Bijlage II: daarnaast officieel certificaat (bijlage IV) én analyseverslag. Controleer in welke bijlage de combinatie staat."
+   },
+   {
+    "type": "LAB",
+    "niveau": "aandacht",
+    "verwijstNaar": "OFFCERT",
+    "opmerking": "Alleen bij bijlage II van Ver. (EU) 2019/1793: analyseverslag van een geaccrediteerd laboratorium dat verwijst naar het officieel certificaat."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -23886,7 +23889,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 1308/13). Documentcodes: C050."
    }
   ],
-  "bron": "TARIC 465 Regulation 1308/13; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 1308/13; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2014-01-01",
   "geldigTot": null
@@ -23914,7 +23917,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 2834/23). Documentcodes: C001, C091."
    }
   ],
-  "bron": "TARIC 465 Regulation 2834/23; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 2834/23; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-12-28",
   "geldigTot": null
@@ -23945,7 +23948,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -23972,34 +23975,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2022-04-09",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-US-Regulation063221",
-  "naam": "Veterinary control – Verenigde Staten (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "1213000011",
-   "1213000019",
-   "1214909020"
-  ],
-  "animo": "*",
-  "landen": [
-   "US"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-04-09",
   "geldigTot": null
@@ -24026,194 +24002,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2022-04-09",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-IS-Regulation063221",
-  "naam": "Veterinary control – Ijsland (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "1213000011",
-   "1213000019",
-   "1214909020"
-  ],
-  "animo": "*",
-  "landen": [
-   "IS"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2022-04-09",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-CH-Regulation063221",
-  "naam": "Veterinary control – Zwitserland (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "1213000011",
-   "1213000019",
-   "1214909020"
-  ],
-  "animo": "*",
-  "landen": [
-   "CH"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2022-04-09",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-UA-Regulation063221",
-  "naam": "Veterinary control – Oekraïne (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "1213000011"
-  ],
-  "animo": "*",
-  "landen": [
-   "UA"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2022-04-09",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-XS-Regulation063221",
-  "naam": "Veterinary control – Servië (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "1213000011",
-   "1213000019",
-   "1214909020"
-  ],
-  "animo": "*",
-  "landen": [
-   "XS"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2022-04-09",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-NZ-Regulation063221",
-  "naam": "Veterinary control – Nieuw-Zeeland (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "1213000011",
-   "1213000019",
-   "1214909020"
-  ],
-  "animo": "*",
-  "landen": [
-   "NZ"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2022-04-09",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-AU-Regulation063221",
-  "naam": "Veterinary control – Australië (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "1213000011",
-   "1213000019",
-   "1214909020"
-  ],
-  "animo": "*",
-  "landen": [
-   "AU"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2022-04-09",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-GB-Regulation063221",
-  "naam": "Veterinary control – Verenigd Koninkrijk (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "1213000011",
-   "1213000019",
-   "1214909020"
-  ],
-  "animo": "*",
-  "landen": [
-   "GB"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-04-09",
   "geldigTot": null
@@ -24241,7 +24030,221 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2022-04-09",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-GB-Regulation063221",
+  "naam": "Veterinary control – Verenigd Koninkrijk (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "1213000011",
+   "1213000019",
+   "1214909020"
+  ],
+  "animo": "*",
+  "landen": [
+   "GB"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2022-04-09",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-XS-Regulation063221",
+  "naam": "Veterinary control – Servië (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "1213000011",
+   "1213000019",
+   "1214909020"
+  ],
+  "animo": "*",
+  "landen": [
+   "XS"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2022-04-09",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-UA-Regulation063221",
+  "naam": "Veterinary control – Oekraïne (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "1213000011"
+  ],
+  "animo": "*",
+  "landen": [
+   "UA"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2022-04-09",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-US-Regulation063221",
+  "naam": "Veterinary control – Verenigde Staten (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "1213000011",
+   "1213000019",
+   "1214909020"
+  ],
+  "animo": "*",
+  "landen": [
+   "US"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2022-04-09",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-CH-Regulation063221",
+  "naam": "Veterinary control – Zwitserland (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "1213000011",
+   "1213000019",
+   "1214909020"
+  ],
+  "animo": "*",
+  "landen": [
+   "CH"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2022-04-09",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-NZ-Regulation063221",
+  "naam": "Veterinary control – Nieuw-Zeeland (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "1213000011",
+   "1213000019",
+   "1214909020"
+  ],
+  "animo": "*",
+  "landen": [
+   "NZ"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2022-04-09",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-AU-Regulation063221",
+  "naam": "Veterinary control – Australië (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "1213000011",
+   "1213000019",
+   "1214909020"
+  ],
+  "animo": "*",
+  "landen": [
+   "AU"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2022-04-09",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-IS-Regulation063221",
+  "naam": "Veterinary control – Ijsland (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "1213000011",
+   "1213000019",
+   "1214909020"
+  ],
+  "animo": "*",
+  "landen": [
+   "IS"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-04-09",
   "geldigTot": null
@@ -24276,7 +24279,7 @@
     "tekst": "Invoerverbod volgens TARIC (Import prohibition (TARIC 277, Decision 0575/22))."
    }
   ],
-  "bron": "TARIC 277 Decision 0575/22; extractie 2026-09-15",
+  "bron": "TARIC 277 Decision 0575/22; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-04-09",
   "geldigTot": null
@@ -24311,7 +24314,7 @@
     "tekst": "Invoerverbod volgens TARIC (Import prohibition (TARIC 277, Decision 0575/22))."
    }
   ],
-  "bron": "TARIC 277 Decision 0575/22; extractie 2026-09-15",
+  "bron": "TARIC 277 Decision 0575/22; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-04-09",
   "geldigTot": null
@@ -24337,7 +24340,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-10-29",
   "geldigTot": null
@@ -24363,7 +24366,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 415 Regulation 2072/19; extractie 2026-09-15",
+  "bron": "TARIC 415 Regulation 2072/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2026-05-05",
   "geldigTot": null
@@ -24401,7 +24404,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 750 Regulation 0848/18; extractie 2026-09-15",
+  "bron": "TARIC 750 Regulation 0848/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-01-01",
   "geldigTot": null
@@ -24435,7 +24438,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
   "geldigTot": null
@@ -24465,7 +24468,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 475, Regulation 1548/17). Documentcodes: Y964."
    }
   ],
-  "bron": "TARIC 475 Regulation 1548/17; extractie 2026-09-15",
+  "bron": "TARIC 475 Regulation 1548/17; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2017-09-16",
   "geldigTot": null
@@ -24574,7 +24577,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
   "geldigTot": null
@@ -24687,7 +24690,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -24712,38 +24715,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2024-08-01",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-FO-Regulation063221-5",
-  "naam": "Veterinary control – Faeröer (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "17021900",
-   "19012000",
-   "19019011",
-   "19019019",
-   "19019091",
-   "19019095",
-   "19019099"
-  ],
-  "animo": "*",
-  "landen": [
-   "FO"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058, Y930."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -24774,7 +24746,38 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2024-08-01",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-FO-Regulation063221-5",
+  "naam": "Veterinary control – Faeröer (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "17021900",
+   "19012000",
+   "19019011",
+   "19019019",
+   "19019091",
+   "19019095",
+   "19019099"
+  ],
+  "animo": "*",
+  "landen": [
+   "FO"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058, Y930."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -24915,9 +24918,259 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-11-14",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-FO-Regulation063221-6",
+  "naam": "Veterinary control – Faeröer (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "17041010",
+   "17041090",
+   "17049010",
+   "17049030",
+   "17049051",
+   "17049055",
+   "17049061",
+   "17049065",
+   "17049071",
+   "17049075",
+   "17049081",
+   "1704909911",
+   "1704909912",
+   "1704909919",
+   "1704909992",
+   "1704909993",
+   "1704909999",
+   "18061015",
+   "18061020",
+   "18061030",
+   "18061090",
+   "18062030",
+   "18062050",
+   "18062080",
+   "1806209512",
+   "1806209513",
+   "1806209519",
+   "1806209592",
+   "1806209593",
+   "1806209599",
+   "18063100",
+   "18063210",
+   "18063290",
+   "18069011",
+   "18069019",
+   "18069031",
+   "18069039",
+   "1806905010",
+   "1806905090",
+   "1806906011",
+   "1806906019",
+   "1806906091",
+   "1806906099",
+   "18069070",
+   "18069090",
+   "19021910",
+   "19021990",
+   "1902301080",
+   "19023090",
+   "19041010",
+   "19041030",
+   "19041090",
+   "19042010",
+   "19042091",
+   "19042095",
+   "19042099",
+   "19049010",
+   "19049080",
+   "19051000",
+   "19052010",
+   "19052030",
+   "19052090",
+   "19053111",
+   "19053119",
+   "19053130",
+   "19053191",
+   "19053199",
+   "19053205",
+   "19053211",
+   "19053219",
+   "19053291",
+   "19053299",
+   "19054010",
+   "19054090",
+   "19059010",
+   "1905902010",
+   "1905902090",
+   "19059030",
+   "19059045",
+   "19059055",
+   "19059070",
+   "19059080",
+   "20011000",
+   "20019010",
+   "20019020",
+   "20019030",
+   "20019040",
+   "20019050",
+   "20019065",
+   "20019070",
+   "20019092",
+   "2001909711",
+   "2001909719",
+   "2001909721",
+   "2001909729",
+   "2001909731",
+   "2001909739",
+   "2001909754",
+   "2001909756",
+   "2001909781",
+   "2001909789",
+   "2001909791",
+   "2001909799",
+   "20041091",
+   "20041099",
+   "20049010",
+   "20049030",
+   "20049050",
+   "20049091",
+   "20049098",
+   "20051000",
+   "20052010",
+   "20052020",
+   "20052080",
+   "20054000",
+   "20055100",
+   "20055900",
+   "20056000",
+   "20057000",
+   "20058000",
+   "20059100",
+   "20059910",
+   "20059920",
+   "20059930",
+   "20059950",
+   "20059960",
+   "2005998021",
+   "2005998029",
+   "2005998091",
+   "2005998092",
+   "2005998093",
+   "2005998094",
+   "2005998098",
+   "2008191230",
+   "2008191240",
+   "2008191280",
+   "2008191320",
+   "2008191380",
+   "2008191930",
+   "2008191941",
+   "2008191949",
+   "2008191950",
+   "2008191980",
+   "2008199230",
+   "2008199240",
+   "2008199280",
+   "2008199320",
+   "2008199380",
+   "2008199520",
+   "2008199540",
+   "2008199580",
+   "2008199930",
+   "2008199941",
+   "2008199949",
+   "2008199950",
+   "2008199980",
+   "20089911",
+   "20089919",
+   "20089921",
+   "20089923",
+   "20089924",
+   "2008992810",
+   "2008992890",
+   "20089931",
+   "2008993410",
+   "2008993490",
+   "20089936",
+   "2008993710",
+   "2008993790",
+   "20089938",
+   "2008994010",
+   "2008994090",
+   "20089941",
+   "20089943",
+   "20089945",
+   "20089948",
+   "2008994910",
+   "2008994960",
+   "2008994970",
+   "2008994980",
+   "20089951",
+   "20089963",
+   "2008996791",
+   "2008996795",
+   "2008996799",
+   "20089972",
+   "20089978",
+   "20089985",
+   "20089991",
+   "2008999911",
+   "2008999919",
+   "2008999920",
+   "2008999930",
+   "2008999935",
+   "2008999950",
+   "2008999960",
+   "2008999979",
+   "2008999980",
+   "2008999990",
+   "21011100",
+   "21011292",
+   "21011298",
+   "21012020",
+   "21012092",
+   "21012098",
+   "21013011",
+   "21013019",
+   "21013091",
+   "21013099",
+   "21031000",
+   "21032000",
+   "21033010",
+   "21033090",
+   "21039010",
+   "21039030",
+   "21039090",
+   "21041000",
+   "21042000",
+   "21061020",
+   "21061080",
+   "21069051",
+   "21069055",
+   "21069092",
+   "21069098",
+   "22087010",
+   "22087090"
+  ],
+  "animo": "*",
+  "landen": [
+   "FO"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058, Y170, Y171, Y174, Y175, Y176, Y177, Y930, Y931."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2024-08-01",
   "geldigTot": null
  },
  {
@@ -25139,6 +25392,7 @@
    "21061020",
    "21061080",
    "21069051",
+   "21069055",
    "21069092",
    "21069098",
    "22087010",
@@ -25157,249 +25411,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2024-08-01",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-FO-Regulation063221-6",
-  "naam": "Veterinary control – Faeröer (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "17041010",
-   "17041090",
-   "17049010",
-   "17049030",
-   "17049051",
-   "17049055",
-   "17049061",
-   "17049065",
-   "17049071",
-   "17049075",
-   "17049081",
-   "1704909911",
-   "1704909912",
-   "1704909919",
-   "1704909992",
-   "1704909993",
-   "1704909999",
-   "18061015",
-   "18061020",
-   "18061030",
-   "18061090",
-   "18062030",
-   "18062050",
-   "18062080",
-   "1806209512",
-   "1806209513",
-   "1806209519",
-   "1806209592",
-   "1806209593",
-   "1806209599",
-   "18063100",
-   "18063210",
-   "18063290",
-   "18069011",
-   "18069019",
-   "18069031",
-   "18069039",
-   "1806905010",
-   "1806905090",
-   "1806906011",
-   "1806906019",
-   "1806906091",
-   "1806906099",
-   "18069070",
-   "18069090",
-   "19021910",
-   "19021990",
-   "1902301080",
-   "19023090",
-   "19041010",
-   "19041030",
-   "19041090",
-   "19042010",
-   "19042091",
-   "19042095",
-   "19042099",
-   "19049010",
-   "19049080",
-   "19051000",
-   "19052010",
-   "19052030",
-   "19052090",
-   "19053111",
-   "19053119",
-   "19053130",
-   "19053191",
-   "19053199",
-   "19053205",
-   "19053211",
-   "19053219",
-   "19053291",
-   "19053299",
-   "19054010",
-   "19054090",
-   "19059010",
-   "1905902010",
-   "1905902090",
-   "19059030",
-   "19059045",
-   "19059055",
-   "19059070",
-   "19059080",
-   "20011000",
-   "20019010",
-   "20019020",
-   "20019030",
-   "20019040",
-   "20019050",
-   "20019065",
-   "20019070",
-   "20019092",
-   "2001909711",
-   "2001909719",
-   "2001909721",
-   "2001909729",
-   "2001909731",
-   "2001909739",
-   "2001909754",
-   "2001909756",
-   "2001909781",
-   "2001909789",
-   "2001909791",
-   "2001909799",
-   "20041091",
-   "20041099",
-   "20049010",
-   "20049030",
-   "20049050",
-   "20049091",
-   "20049098",
-   "20051000",
-   "20052010",
-   "20052020",
-   "20052080",
-   "20054000",
-   "20055100",
-   "20055900",
-   "20056000",
-   "20057000",
-   "20058000",
-   "20059100",
-   "20059910",
-   "20059920",
-   "20059930",
-   "20059950",
-   "20059960",
-   "2005998021",
-   "2005998029",
-   "2005998091",
-   "2005998092",
-   "2005998093",
-   "2005998094",
-   "2005998098",
-   "2008191230",
-   "2008191240",
-   "2008191280",
-   "2008191320",
-   "2008191380",
-   "2008191930",
-   "2008191941",
-   "2008191949",
-   "2008191950",
-   "2008191980",
-   "2008199230",
-   "2008199240",
-   "2008199280",
-   "2008199320",
-   "2008199380",
-   "2008199520",
-   "2008199540",
-   "2008199580",
-   "2008199930",
-   "2008199941",
-   "2008199949",
-   "2008199950",
-   "2008199980",
-   "20089911",
-   "20089919",
-   "20089921",
-   "20089923",
-   "20089924",
-   "2008992810",
-   "2008992890",
-   "20089931",
-   "2008993410",
-   "2008993490",
-   "20089936",
-   "2008993710",
-   "2008993790",
-   "20089938",
-   "2008994010",
-   "2008994090",
-   "20089941",
-   "20089943",
-   "20089945",
-   "20089948",
-   "2008994910",
-   "2008994960",
-   "2008994970",
-   "2008994980",
-   "20089951",
-   "20089963",
-   "2008996791",
-   "2008996795",
-   "2008996799",
-   "20089972",
-   "20089978",
-   "20089985",
-   "20089991",
-   "2008999911",
-   "2008999919",
-   "2008999920",
-   "2008999930",
-   "2008999935",
-   "2008999950",
-   "2008999960",
-   "2008999979",
-   "2008999980",
-   "2008999990",
-   "21011100",
-   "21011292",
-   "21011298",
-   "21012020",
-   "21012092",
-   "21012098",
-   "21013011",
-   "21013019",
-   "21013091",
-   "21013099",
-   "21041000",
-   "21042000",
-   "21061020",
-   "21061080",
-   "21069051",
-   "21069092",
-   "21069098",
-   "22087010",
-   "22087090"
-  ],
-  "animo": "*",
-  "landen": [
-   "FO"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058, Y170, Y171, Y174, Y175, Y176, Y177, Y930, Y931."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -25519,7 +25531,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -25558,36 +25570,9 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 731 Regulation 1793/19; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 1793/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-03-15",
-  "geldigTot": null
- },
- {
-  "id": "taric-410-GL-Regulation063221-7",
-  "naam": "Veterinary control – Groenland (Regulation 0632/21)",
-  "type": "PRD",
-  "gn": [
-   "18062010",
-   "18062070",
-   "19024090"
-  ],
-  "animo": "*",
-  "landen": [
-   "GL"
-  ],
-  "landenExclude": [],
-  "documenten": [
-   {
-    "type": "HC",
-    "niveau": "verplicht",
-    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058, Y170, Y171, Y174, Y175, Y176, Y177, Y931."
-   }
-  ],
-  "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
-  "bronType": "taric",
-  "geldigVanaf": "2024-08-01",
   "geldigTot": null
  },
  {
@@ -25612,7 +25597,34 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
+  "bronType": "taric",
+  "geldigVanaf": "2024-08-01",
+  "geldigTot": null
+ },
+ {
+  "id": "taric-410-GL-Regulation063221-7",
+  "naam": "Veterinary control – Groenland (Regulation 0632/21)",
+  "type": "PRD",
+  "gn": [
+   "18062010",
+   "18062070",
+   "19024090"
+  ],
+  "animo": "*",
+  "landen": [
+   "GL"
+  ],
+  "landenExclude": [],
+  "documenten": [
+   {
+    "type": "HC",
+    "niveau": "verplicht",
+    "opmerking": "Veterinaire controle: bij invoer is een GGB-P (CHED-P, N853) vereist. Het GGB wordt in Portbase opgesteld op basis van het officiële gezondheidscertificaat van het derde land. Vrijstellingscodes: Y058, Y170, Y171, Y174, Y175, Y176, Y177, Y931."
+   }
+  ],
+  "meldingen": [],
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -25645,7 +25657,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -25683,7 +25695,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -25716,7 +25728,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -25848,10 +25860,18 @@
    "2008999979",
    "2008999980",
    "2008999990",
+   "21031000",
+   "21032000",
+   "21033010",
+   "21033090",
+   "21039010",
+   "21039030",
+   "21039090",
    "21041000",
    "21061020",
    "21061080",
    "21069051",
+   "21069055",
    "21069092"
   ],
   "animo": "*",
@@ -25874,7 +25894,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2026-07-15",
   "geldigTot": null
@@ -25906,7 +25926,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2024-08-01",
   "geldigTot": null
@@ -26012,10 +26032,18 @@
    "2008999979",
    "2008999980",
    "2008999990",
+   "21031000",
+   "21032000",
+   "21033010",
+   "21033090",
+   "21039010",
+   "21039030",
+   "21039090",
    "21041000",
    "21061020",
    "21061080",
    "21069051",
+   "21069055",
    "21069092"
   ],
   "animo": "*",
@@ -26031,7 +26059,7 @@
    }
   ],
   "meldingen": [],
-  "bron": "TARIC 410 Regulation 0632/21; extractie 2026-09-15",
+  "bron": "TARIC 410 Regulation 0632/21; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2026-07-23",
   "geldigTot": null
@@ -26218,7 +26246,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Decision 0394/05). Documentcodes: C652."
    }
   ],
-  "bron": "TARIC 465 Decision 0394/05; extractie 2026-09-15",
+  "bron": "TARIC 465 Decision 0394/05; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2009-03-01",
   "geldigTot": null
@@ -26252,7 +26280,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0273/18). Documentcodes: C014, C015."
    }
   ],
-  "bron": "TARIC 465 Regulation 0273/18; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0273/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2019-06-21",
   "geldigTot": null
@@ -26285,7 +26313,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0273/18). Documentcodes: C014, C015, C652."
    }
   ],
-  "bron": "TARIC 465 Regulation 0273/18; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0273/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2021-04-16",
   "geldigTot": null
@@ -26435,7 +26463,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Decision 0232/06). Documentcodes: C652."
    }
   ],
-  "bron": "TARIC 465 Decision 0232/06; extractie 2026-09-15",
+  "bron": "TARIC 465 Decision 0232/06; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2009-03-01",
   "geldigTot": null
@@ -26612,7 +26640,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Decision 0001/19). Documentcodes: C014, C015, C080, C081."
    }
   ],
-  "bron": "TARIC 465 Decision 0001/19; extractie 2026-09-15",
+  "bron": "TARIC 465 Decision 0001/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2019-02-01",
   "geldigTot": null
@@ -26700,7 +26728,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0273/18). Documentcodes: C014, C015."
    }
   ],
-  "bron": "TARIC 465 Regulation 0273/18; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0273/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2021-12-24",
   "geldigTot": null
@@ -26877,7 +26905,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0273/18). Documentcodes: C014, C015, C083."
    }
   ],
-  "bron": "TARIC 465 Regulation 0273/18; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0273/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2021-12-24",
   "geldigTot": null
@@ -26904,7 +26932,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0273/18). Documentcodes: C017, C018."
    }
   ],
-  "bron": "TARIC 465 Regulation 0273/18; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0273/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-11-19",
   "geldigTot": null
@@ -26931,7 +26959,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0273/18). Documentcodes: C017, C018."
    }
   ],
-  "bron": "TARIC 465 Regulation 0273/18; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0273/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-11-19",
   "geldigTot": null
@@ -26958,7 +26986,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0273/18). Documentcodes: C017, C018."
    }
   ],
-  "bron": "TARIC 465 Regulation 0273/18; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0273/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-11-19",
   "geldigTot": null
@@ -27007,7 +27035,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0273/18). Documentcodes: C014, C015."
    }
   ],
-  "bron": "TARIC 465 Regulation 0273/18; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0273/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2019-07-23",
   "geldigTot": null
@@ -27031,7 +27059,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0555/08). Documentcodes: C014, C015."
    }
   ],
-  "bron": "TARIC 465 Regulation 0555/08; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0555/08; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2019-07-23",
   "geldigTot": null
@@ -27060,7 +27088,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0273/18). Documentcodes: C014, C015."
    }
   ],
-  "bron": "TARIC 465 Regulation 0273/18; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0273/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2021-12-24",
   "geldigTot": null
@@ -27176,7 +27204,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 0273/18). Documentcodes: C014, C015."
    }
   ],
-  "bron": "TARIC 465 Regulation 0273/18; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 0273/18; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2021-12-24",
   "geldigTot": null
@@ -27206,7 +27234,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 1237/16). Documentcodes: L001, Y036."
    }
   ],
-  "bron": "TARIC 465 Regulation 1237/16; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 1237/16; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-09-16",
   "geldigTot": null
@@ -27230,7 +27258,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 2834/23). Documentcodes: C666, C667, C668."
    }
   ],
-  "bron": "TARIC 465 Regulation 2834/23; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 2834/23; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2023-12-28",
   "geldigTot": null
@@ -27265,7 +27293,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 1031/08). Documentcodes: A004."
    }
   ],
-  "bron": "TARIC 465 Regulation 1031/08; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 1031/08; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2009-01-01",
   "geldigTot": null
@@ -27288,7 +27316,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 475, Regulation 0111/05). Documentcodes: L135."
    }
   ],
-  "bron": "TARIC 475 Regulation 0111/05; extractie 2026-09-15",
+  "bron": "TARIC 475 Regulation 0111/05; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-01-01",
   "geldigTot": null
@@ -27311,7 +27339,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 475, Regulation 0111/05). Documentcodes: geen."
    }
   ],
-  "bron": "TARIC 475 Regulation 0111/05; extractie 2026-09-15",
+  "bron": "TARIC 475 Regulation 0111/05; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-01-01",
   "geldigTot": null
@@ -27336,7 +27364,7 @@
     "tekst": "Import control (TARIC 714, Regulation 0267/12). Documentcodes: C067, Y069, Y949."
    }
   ],
-  "bron": "TARIC 714 Regulation 0267/12; extractie 2026-09-15",
+  "bron": "TARIC 714 Regulation 0267/12; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-01-01",
   "geldigTot": null
@@ -27362,7 +27390,7 @@
     "tekst": "Import control (TARIC 714, Regulation 0267/12). Documentcodes: Y949."
    }
   ],
-  "bron": "TARIC 714 Regulation 0267/12; extractie 2026-09-15",
+  "bron": "TARIC 714 Regulation 0267/12; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-09-30",
   "geldigTot": null
@@ -27386,7 +27414,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 1509/17). Documentcodes: Y944."
    }
   ],
-  "bron": "TARIC 465 Regulation 1509/17; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 1509/17; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2022-01-01",
   "geldigTot": null
@@ -27416,7 +27444,7 @@
     "tekst": "Import control (TARIC 731, Regulation 0765/06). Documentcodes: Y757, Y758, Y759."
    }
   ],
-  "bron": "TARIC 731 Regulation 0765/06; extractie 2026-09-15",
+  "bron": "TARIC 731 Regulation 0765/06; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-07-20",
   "geldigTot": null
@@ -27440,7 +27468,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 465, Regulation 1509/17). Documentcodes: Y970."
    }
   ],
-  "bron": "TARIC 465 Regulation 1509/17; extractie 2026-09-15",
+  "bron": "TARIC 465 Regulation 1509/17; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2019-07-01",
   "geldigTot": null
@@ -27471,7 +27499,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 475, Regulation 3254/91). Documentcodes: C056."
    }
   ],
-  "bron": "TARIC 475 Regulation 3254/91; extractie 2026-09-15",
+  "bron": "TARIC 475 Regulation 3254/91; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2013-07-01",
   "geldigTot": null
@@ -27501,7 +27529,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 475, Regulation 3254/91). Documentcodes: C056, C400."
    }
   ],
-  "bron": "TARIC 475 Regulation 3254/91; extractie 2026-09-15",
+  "bron": "TARIC 475 Regulation 3254/91; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2013-07-01",
   "geldigTot": null
@@ -27532,7 +27560,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 475, Regulation 3254/91). Documentcodes: geen."
    }
   ],
-  "bron": "TARIC 475 Regulation 3254/91; extractie 2026-09-15",
+  "bron": "TARIC 475 Regulation 3254/91; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2012-01-01",
   "geldigTot": null
@@ -27560,7 +27588,7 @@
     "tekst": "Import prohibition on goods for torture and repression (TARIC 705, Regulation 0125/19). Documentcodes: C064, Y904."
    }
   ],
-  "bron": "TARIC 705 Regulation 0125/19; extractie 2026-09-15",
+  "bron": "TARIC 705 Regulation 0125/19; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2025-08-20",
   "geldigTot": null
@@ -27594,10 +27622,10 @@
   "meldingen": [
    {
     "niveau": "aandacht",
-    "tekst": "Importcontrole/sanctiemaatregel volgens TARIC (Import control (TARIC 762, Regulation 0833/14)). Documentcodes: L142, L143, Y681, Y859, Y874."
+    "tekst": "Importcontrole/sanctiemaatregel volgens TARIC (Import control (TARIC 762, Regulation 0833/14)). Documentcodes: ."
    }
   ],
-  "bron": "TARIC 762 Regulation 0833/14; extractie 2026-09-15",
+  "bron": "TARIC 762 Regulation 0833/14; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2026-07-24",
   "geldigTot": "2027-12-31"
@@ -27634,10 +27662,10 @@
     "tekst": "Importcontrole/sanctiemaatregel volgens TARIC (Import control (TARIC 762, Regulation 0833/14)). Documentcodes: L142, L143, Y685, Y859, Y874."
    }
   ],
-  "bron": "TARIC 762 Regulation 0833/14; extractie 2026-09-15",
+  "bron": "TARIC 762 Regulation 0833/14; extractie 1201-26-20",
   "bronType": "taric",
-  "geldigVanaf": "2026-07-24",
-  "geldigTot": null
+  "geldigVanaf": "2026-10-26",
+  "geldigTot": "2027-12-31"
  },
  {
   "id": "taric-475-KP-Regulation183617",
@@ -27717,7 +27745,7 @@
     "tekst": "Restriction on entry into free circulation (TARIC 475, Regulation 1836/17). Documentcodes: Y084."
    }
   ],
-  "bron": "TARIC 475 Regulation 1836/17; extractie 2026-09-15",
+  "bron": "TARIC 475 Regulation 1836/17; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2017-10-12",
   "geldigTot": null
@@ -27760,7 +27788,7 @@
     "tekst": "Invoerverbod volgens TARIC (Import prohibition (TARIC 277, Regulation 0936/15))."
    }
   ],
-  "bron": "TARIC 277 Regulation 0936/15; extractie 2026-09-15",
+  "bron": "TARIC 277 Regulation 0936/15; extractie 1201-26-20",
   "bronType": "taric",
   "geldigVanaf": "2015-07-15",
   "geldigTot": null
